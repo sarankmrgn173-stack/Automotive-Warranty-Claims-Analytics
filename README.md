@@ -69,10 +69,10 @@ This dashboard answers these questions in one place.
 
 ## 📸 Dashboard Screenshots
 ### 1. Executive Overview
-![Executive Overview](screenshots/01_executive_overview.png)
+![Executive Overview](01_executive_overview.png)
 
 ### 2. Warranty Cost Analysis
-![Warranty Cost Analysis](screenshots/02_warranty_cost_analysis.png)
+![Warranty Cost Analysis](02_warranty_cost_analysis.png)
 
 ### 3. Failure & Component Analysis
 ![Failure & Component Analysis](screenshots/03_failure_component_analysis.png)
