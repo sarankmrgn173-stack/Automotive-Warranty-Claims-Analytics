@@ -2,7 +2,7 @@
 
 > **Note:** Sample dataset — generic model names — not affiliated with any organization.
 
-![Dashboard Banner](assets/warranty_banner.png)
+![Dashboard Banner](warranty_banner.png)
 
 ## 📋 Project Overview
 An advanced, interactive 6-page warranty claims analytics dashboard that turns raw
@@ -75,16 +75,16 @@ This dashboard answers these questions in one place.
 ![Warranty Cost Analysis](02_warranty_cost_analysis.png)
 
 ### 3. Failure & Component Analysis
-![Failure & Component Analysis](screenshots/03_failure_component_analysis.png)
+![Failure & Component Analysis](03_failure_component_analysis.png)
 
 ### 4. Vehicle & Regional Performance
-![Vehicle & Regional Performance](screenshots/04_vehicle_regional_performance.png)
+![Vehicle & Regional Performance](04_vehicle_regional_performance.png)
 
 ### 5. Trend & Forecast
-![Trend & Forecast](screenshots/05_trend_forecast.png)
+![Trend & Forecast](05_trend_forecast.png)
 
 ### 6. Repeat Claims & Insights
-![Repeat Claims & Insights](screenshots/06_repeat_claims_insights.png)
+![Repeat Claims & Insights](06_repeat_claims_insights.png)
 
 ## 🚀 How to View
 1. Download or clone this repository
