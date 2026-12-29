@@ -1,0 +1,3026 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-01",
+  "part": 41901.0,
+  "labour": 39198.88
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-02",
+  "part": 4498.32,
+  "labour": 16505.91
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-03",
+  "part": 62941.78,
+  "labour": 23901.77
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-04",
+  "part": 60723.05,
+  "labour": 26583.3
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-05",
+  "part": 17756.87,
+  "labour": 23619.83
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-06",
+  "part": 4270.02,
+  "labour": 36337.72
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-07",
+  "part": 50812.98,
+  "labour": 24804.87
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-08",
+  "part": 59636.39,
+  "labour": 42906.91
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-09",
+  "part": 118231.75,
+  "labour": 53615.07
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-10",
+  "part": 93520.05,
+  "labour": 66909.95
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-11",
+  "part": 43850.97,
+  "labour": 40814.74
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2023-12",
+  "part": 105422.34,
+  "labour": 69626.36
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-01",
+  "part": 44896.990000000005,
+  "labour": 47263.89
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-02",
+  "part": 63120.18,
+  "labour": 67847.79000000001
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-03",
+  "part": 50017.29,
+  "labour": 68225.11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-04",
+  "part": 68421.05,
+  "labour": 90062.02
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-05",
+  "part": 93135.91,
+  "labour": 85232.47
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-06",
+  "part": 60426.93,
+  "labour": 57209.37
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-07",
+  "part": 105087.03,
+  "labour": 98296.27
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-08",
+  "part": 162183.93,
+  "labour": 95353.11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-09",
+  "part": 88266.87,
+  "labour": 82114.16
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-10",
+  "part": 107715.29,
+  "labour": 103318.59
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-11",
+  "part": 74461.9,
+  "labour": 60904.86
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2024-12",
+  "part": 135546.9,
+  "labour": 75150.98999999999
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-01",
+  "part": 84166.13,
+  "labour": 123029.15
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-02",
+  "part": 199138.33000000002,
+  "labour": 136810.14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-03",
+  "part": 155121.48,
+  "labour": 134219.04
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-04",
+  "part": 129673.11,
+  "labour": 98226.56
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-05",
+  "part": 192107.93,
+  "labour": 99728.54000000001
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-06",
+  "part": 120555.41,
+  "labour": 105439.13
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-07",
+  "part": 126873.23999999999,
+  "labour": 119473.87
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-08",
+  "part": 122851.58,
+  "labour": 102950.78
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-09",
+  "part": 113904.09,
+  "labour": 100013.23999999999
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-10",
+  "part": 110750.32,
+  "labour": 76270.61
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-11",
+  "part": 141133.26,
+  "labour": 114101.19
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "month": "2025-12",
+  "part": 76905.14,
+  "labour": 89062.31
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-01",
+  "part": 41901.0,
+  "labour": 39198.88
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-02",
+  "part": 4498.32,
+  "labour": 16505.91
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-03",
+  "part": 62941.78,
+  "labour": 23901.77
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-04",
+  "part": 60723.05,
+  "labour": 26583.3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-05",
+  "part": 17756.87,
+  "labour": 23619.83
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-06",
+  "part": 4270.02,
+  "labour": 36337.72
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-07",
+  "part": 50812.98,
+  "labour": 24804.87
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-08",
+  "part": 59636.39,
+  "labour": 42906.91
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-09",
+  "part": 118231.75,
+  "labour": 53615.07
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-10",
+  "part": 93520.05,
+  "labour": 66909.95
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-11",
+  "part": 43850.97,
+  "labour": 40814.74
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "month": "2023-12",
+  "part": 105422.34,
+  "labour": 69626.36
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-01",
+  "part": 44896.990000000005,
+  "labour": 47263.89
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-02",
+  "part": 63120.18,
+  "labour": 67847.79000000001
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-03",
+  "part": 50017.29,
+  "labour": 68225.11
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-04",
+  "part": 68421.05,
+  "labour": 90062.02
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-05",
+  "part": 93135.91,
+  "labour": 85232.47
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-06",
+  "part": 60426.93,
+  "labour": 57209.37
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-07",
+  "part": 105087.03,
+  "labour": 98296.27
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-08",
+  "part": 162183.93,
+  "labour": 95353.11
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-09",
+  "part": 88266.87,
+  "labour": 82114.16
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-10",
+  "part": 107715.29,
+  "labour": 103318.59
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-11",
+  "part": 74461.9,
+  "labour": 60904.86
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "month": "2024-12",
+  "part": 135546.9,
+  "labour": 75150.98999999999
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-01",
+  "part": 84166.13,
+  "labour": 123029.15
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-02",
+  "part": 199138.33000000002,
+  "labour": 136810.14
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-03",
+  "part": 155121.48,
+  "labour": 134219.04
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-04",
+  "part": 129673.11,
+  "labour": 98226.56
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-05",
+  "part": 192107.93,
+  "labour": 99728.54000000001
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-06",
+  "part": 120555.41,
+  "labour": 105439.13
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-07",
+  "part": 126873.23999999999,
+  "labour": 119473.87
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-08",
+  "part": 122851.58,
+  "labour": 102950.78
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-09",
+  "part": 113904.09,
+  "labour": 100013.23999999999
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-10",
+  "part": 110750.32,
+  "labour": 76270.61
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-11",
+  "part": 141133.26,
+  "labour": 114101.19
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "month": "2025-12",
+  "part": 76905.14,
+  "labour": 89062.31
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-01",
+  "part": 40158.04,
+  "labour": 32716.62
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-02",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-03",
+  "part": 6196.07,
+  "labour": 7477.6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-04",
+  "part": 23017.89,
+  "labour": 690.9300000000001
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-05",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-06",
+  "part": 4270.02,
+  "labour": 1187.72
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-07",
+  "part": 50169.380000000005,
+  "labour": 13999.28
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-08",
+  "part": 38832.99,
+  "labour": 13704.04
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-09",
+  "part": 39764.229999999996,
+  "labour": 16355.03
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-10",
+  "part": 19837.29,
+  "labour": 11265.57
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-11",
+  "part": 11509.51,
+  "labour": 12508.619999999999
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2023-12",
+  "part": 25965.37,
+  "labour": 14927.5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-01",
+  "part": 7683.360000000001,
+  "labour": 559.06
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-02",
+  "part": 32321.95,
+  "labour": 14412.470000000001
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-03",
+  "part": 12482.94,
+  "labour": 5520.42
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-04",
+  "part": 29243.22,
+  "labour": 21617.010000000002
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-05",
+  "part": 63579.74,
+  "labour": 27327.62
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-06",
+  "part": 39876.66,
+  "labour": 15101.79
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-07",
+  "part": 57151.85,
+  "labour": 46233.41
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-08",
+  "part": 83406.37,
+  "labour": 28931.46
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-09",
+  "part": 26476.28,
+  "labour": 14792.56
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-10",
+  "part": 34518.64,
+  "labour": 32277.7
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-11",
+  "part": 5950.51,
+  "labour": 4597.57
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2024-12",
+  "part": 42798.16,
+  "labour": 11486.18
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-01",
+  "part": 43987.659999999996,
+  "labour": 28218.14
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-02",
+  "part": 52458.100000000006,
+  "labour": 21156.16
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-03",
+  "part": 61557.39,
+  "labour": 36379.89
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-04",
+  "part": 38120.0,
+  "labour": 19614.64
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-05",
+  "part": 78801.83,
+  "labour": 29905.34
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-06",
+  "part": 38180.96,
+  "labour": 13103.189999999999
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-07",
+  "part": 79975.44,
+  "labour": 43883.65
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-08",
+  "part": 39588.47,
+  "labour": 23739.56
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-09",
+  "part": 26362.68,
+  "labour": 6111.59
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-10",
+  "part": 58074.97,
+  "labour": 22695.7
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-11",
+  "part": 66542.93,
+  "labour": 34340.4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "month": "2025-12",
+  "part": 29408.370000000003,
+  "labour": 20792.260000000002
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-01",
+  "part": 40158.04,
+  "labour": 32716.62
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-02",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-03",
+  "part": 6196.07,
+  "labour": 7477.6
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-04",
+  "part": 23017.89,
+  "labour": 690.9300000000001
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-05",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-06",
+  "part": 4270.02,
+  "labour": 1187.72
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-07",
+  "part": 50169.380000000005,
+  "labour": 13999.28
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-08",
+  "part": 38832.99,
+  "labour": 13704.04
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-09",
+  "part": 39764.229999999996,
+  "labour": 16355.03
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-10",
+  "part": 19837.29,
+  "labour": 11265.57
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-11",
+  "part": 11509.51,
+  "labour": 12508.619999999999
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "month": "2023-12",
+  "part": 25965.37,
+  "labour": 14927.5
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-01",
+  "part": 7683.360000000001,
+  "labour": 559.06
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-02",
+  "part": 32321.95,
+  "labour": 14412.470000000001
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-03",
+  "part": 12482.94,
+  "labour": 5520.42
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-04",
+  "part": 29243.22,
+  "labour": 21617.010000000002
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-05",
+  "part": 63579.74,
+  "labour": 27327.62
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-06",
+  "part": 39876.66,
+  "labour": 15101.79
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-07",
+  "part": 57151.85,
+  "labour": 46233.41
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-08",
+  "part": 83406.37,
+  "labour": 28931.46
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-09",
+  "part": 26476.28,
+  "labour": 14792.56
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-10",
+  "part": 34518.64,
+  "labour": 32277.7
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-11",
+  "part": 5950.51,
+  "labour": 4597.57
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "month": "2024-12",
+  "part": 42798.16,
+  "labour": 11486.18
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-01",
+  "part": 43987.659999999996,
+  "labour": 28218.14
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-02",
+  "part": 52458.100000000006,
+  "labour": 21156.16
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-03",
+  "part": 61557.39,
+  "labour": 36379.89
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-04",
+  "part": 38120.0,
+  "labour": 19614.64
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-05",
+  "part": 78801.83,
+  "labour": 29905.34
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-06",
+  "part": 38180.96,
+  "labour": 13103.189999999999
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-07",
+  "part": 79975.44,
+  "labour": 43883.65
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-08",
+  "part": 39588.47,
+  "labour": 23739.56
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-09",
+  "part": 26362.68,
+  "labour": 6111.59
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-10",
+  "part": 58074.97,
+  "labour": 22695.7
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-11",
+  "part": 66542.93,
+  "labour": 34340.4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "month": "2025-12",
+  "part": 29408.370000000003,
+  "labour": 20792.260000000002
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-01",
+  "part": 0.0,
+  "labour": 5326.09
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-02",
+  "part": 0.0,
+  "labour": 3709.06
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-03",
+  "part": 0.0,
+  "labour": 1890.17
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-04",
+  "part": 0.0,
+  "labour": 10066.08
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-05",
+  "part": 0.0,
+  "labour": 5218.71
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-06",
+  "part": 0.0,
+  "labour": 2639.82
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-07",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-08",
+  "part": 0.0,
+  "labour": 7593.36
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-09",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-10",
+  "part": 0.0,
+  "labour": 8264.74
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-11",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2023-12",
+  "part": 0.0,
+  "labour": 2102.12
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-01",
+  "part": 0.0,
+  "labour": 3267.55
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-02",
+  "part": 0.0,
+  "labour": 16869.78
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-03",
+  "part": 0.0,
+  "labour": 31002.37
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-04",
+  "part": 0.0,
+  "labour": 25746.55
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-05",
+  "part": 0.0,
+  "labour": 20317.92
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-06",
+  "part": 0.0,
+  "labour": 24958.46
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-07",
+  "part": 0.0,
+  "labour": 9838.869999999999
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-08",
+  "part": 0.0,
+  "labour": 5446.57
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-09",
+  "part": 0.0,
+  "labour": 18180.13
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-10",
+  "part": 0.0,
+  "labour": 25066.3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-11",
+  "part": 0.0,
+  "labour": 24718.21
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2024-12",
+  "part": 0.0,
+  "labour": 3914.41
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-01",
+  "part": 0.0,
+  "labour": 15143.02
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-02",
+  "part": 0.0,
+  "labour": 38277.5
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-03",
+  "part": 0.0,
+  "labour": 22832.56
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-04",
+  "part": 0.0,
+  "labour": 19685.23
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-05",
+  "part": 0.0,
+  "labour": 7786.6900000000005
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-06",
+  "part": 0.0,
+  "labour": 12399.36
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-07",
+  "part": 0.0,
+  "labour": 27933.15
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-08",
+  "part": 0.0,
+  "labour": 9969.439999999999
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-09",
+  "part": 0.0,
+  "labour": 17504.510000000002
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-10",
+  "part": 0.0,
+  "labour": 18747.04
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-11",
+  "part": 0.0,
+  "labour": 7192.24
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "month": "2025-12",
+  "part": 0.0,
+  "labour": 5474.35
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-01",
+  "part": 0.0,
+  "labour": 5326.09
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-02",
+  "part": 0.0,
+  "labour": 3709.06
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-03",
+  "part": 0.0,
+  "labour": 1890.17
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-04",
+  "part": 0.0,
+  "labour": 10066.08
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-05",
+  "part": 0.0,
+  "labour": 5218.71
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-06",
+  "part": 0.0,
+  "labour": 2639.82
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-07",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-08",
+  "part": 0.0,
+  "labour": 7593.36
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-09",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-10",
+  "part": 0.0,
+  "labour": 8264.74
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-11",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "month": "2023-12",
+  "part": 0.0,
+  "labour": 2102.12
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-01",
+  "part": 0.0,
+  "labour": 3267.55
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-02",
+  "part": 0.0,
+  "labour": 16869.78
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-03",
+  "part": 0.0,
+  "labour": 31002.37
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-04",
+  "part": 0.0,
+  "labour": 25746.55
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-05",
+  "part": 0.0,
+  "labour": 20317.92
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-06",
+  "part": 0.0,
+  "labour": 24958.46
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-07",
+  "part": 0.0,
+  "labour": 9838.869999999999
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-08",
+  "part": 0.0,
+  "labour": 5446.57
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-09",
+  "part": 0.0,
+  "labour": 18180.13
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-10",
+  "part": 0.0,
+  "labour": 25066.3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-11",
+  "part": 0.0,
+  "labour": 24718.21
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "month": "2024-12",
+  "part": 0.0,
+  "labour": 3914.41
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-01",
+  "part": 0.0,
+  "labour": 15143.02
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-02",
+  "part": 0.0,
+  "labour": 38277.5
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-03",
+  "part": 0.0,
+  "labour": 22832.56
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-04",
+  "part": 0.0,
+  "labour": 19685.23
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-05",
+  "part": 0.0,
+  "labour": 7786.6900000000005
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-06",
+  "part": 0.0,
+  "labour": 12399.36
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-07",
+  "part": 0.0,
+  "labour": 27933.15
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-08",
+  "part": 0.0,
+  "labour": 9969.439999999999
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-09",
+  "part": 0.0,
+  "labour": 17504.510000000002
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-10",
+  "part": 0.0,
+  "labour": 18747.04
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-11",
+  "part": 0.0,
+  "labour": 7192.24
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "month": "2025-12",
+  "part": 0.0,
+  "labour": 5474.35
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-01",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-02",
+  "part": 0.0,
+  "labour": 1244.9299999999998
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-03",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-04",
+  "part": 0.0,
+  "labour": 12656.0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-05",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-06",
+  "part": 0.0,
+  "labour": 24600.74
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-07",
+  "part": 0.0,
+  "labour": 10017.64
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-08",
+  "part": 0.0,
+  "labour": 3989.87
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-09",
+  "part": 0.0,
+  "labour": 19525.5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-10",
+  "part": 0.0,
+  "labour": 13329.72
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-11",
+  "part": 0.0,
+  "labour": 6811.1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2023-12",
+  "part": 0.0,
+  "labour": 19058.61
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-01",
+  "part": 0.0,
+  "labour": 30259.33
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-02",
+  "part": 0.0,
+  "labour": 16345.830000000002
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-03",
+  "part": 0.0,
+  "labour": 19050.79
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-04",
+  "part": 0.0,
+  "labour": 16162.46
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-05",
+  "part": 0.0,
+  "labour": 16209.369999999999
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-06",
+  "part": 0.0,
+  "labour": 498.27
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-07",
+  "part": 0.0,
+  "labour": 5876.16
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-08",
+  "part": 0.0,
+  "labour": 22216.39
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-09",
+  "part": 0.0,
+  "labour": 28811.09
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-10",
+  "part": 0.0,
+  "labour": 17890.64
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-11",
+  "part": 0.0,
+  "labour": 8930.289999999999
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2024-12",
+  "part": 0.0,
+  "labour": 10973.5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-01",
+  "part": 0.0,
+  "labour": 30820.32
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-02",
+  "part": 0.0,
+  "labour": 29703.510000000002
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-03",
+  "part": 0.0,
+  "labour": 26841.77
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-04",
+  "part": 0.0,
+  "labour": 30978.21
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-05",
+  "part": 0.0,
+  "labour": 11944.06
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-06",
+  "part": 0.0,
+  "labour": 27650.670000000002
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-07",
+  "part": 0.0,
+  "labour": 21247.370000000003
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-08",
+  "part": 0.0,
+  "labour": 28126.12
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-09",
+  "part": 0.0,
+  "labour": 17461.56
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-10",
+  "part": 0.0,
+  "labour": 2641.7
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-11",
+  "part": 0.0,
+  "labour": 54850.88
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "month": "2025-12",
+  "part": 0.0,
+  "labour": 17904.86
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-01",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-02",
+  "part": 0.0,
+  "labour": 1244.9299999999998
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-03",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-04",
+  "part": 0.0,
+  "labour": 12656.0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-05",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-06",
+  "part": 0.0,
+  "labour": 24600.74
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-07",
+  "part": 0.0,
+  "labour": 10017.64
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-08",
+  "part": 0.0,
+  "labour": 3989.87
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-09",
+  "part": 0.0,
+  "labour": 19525.5
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-10",
+  "part": 0.0,
+  "labour": 13329.72
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-11",
+  "part": 0.0,
+  "labour": 6811.1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "month": "2023-12",
+  "part": 0.0,
+  "labour": 19058.61
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-01",
+  "part": 0.0,
+  "labour": 30259.33
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-02",
+  "part": 0.0,
+  "labour": 16345.830000000002
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-03",
+  "part": 0.0,
+  "labour": 19050.79
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-04",
+  "part": 0.0,
+  "labour": 16162.46
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-05",
+  "part": 0.0,
+  "labour": 16209.369999999999
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-06",
+  "part": 0.0,
+  "labour": 498.27
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-07",
+  "part": 0.0,
+  "labour": 5876.16
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-08",
+  "part": 0.0,
+  "labour": 22216.39
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-09",
+  "part": 0.0,
+  "labour": 28811.09
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-10",
+  "part": 0.0,
+  "labour": 17890.64
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-11",
+  "part": 0.0,
+  "labour": 8930.289999999999
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "month": "2024-12",
+  "part": 0.0,
+  "labour": 10973.5
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-01",
+  "part": 0.0,
+  "labour": 30820.32
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-02",
+  "part": 0.0,
+  "labour": 29703.510000000002
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-03",
+  "part": 0.0,
+  "labour": 26841.77
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-04",
+  "part": 0.0,
+  "labour": 30978.21
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-05",
+  "part": 0.0,
+  "labour": 11944.06
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-06",
+  "part": 0.0,
+  "labour": 27650.670000000002
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-07",
+  "part": 0.0,
+  "labour": 21247.370000000003
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-08",
+  "part": 0.0,
+  "labour": 28126.12
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-09",
+  "part": 0.0,
+  "labour": 17461.56
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-10",
+  "part": 0.0,
+  "labour": 2641.7
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-11",
+  "part": 0.0,
+  "labour": 54850.88
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "month": "2025-12",
+  "part": 0.0,
+  "labour": 17904.86
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-01",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-02",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-03",
+  "part": 32673.04,
+  "labour": 11508.130000000001
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-04",
+  "part": 12215.85,
+  "labour": 1100.9099999999999
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-05",
+  "part": 13945.57,
+  "labour": 14177.73
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-06",
+  "part": 0.0,
+  "labour": 7683.01
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-07",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-08",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-09",
+  "part": 25790.04,
+  "labour": 8564.710000000001
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-10",
+  "part": 29937.61,
+  "labour": 13007.830000000002
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-11",
+  "part": 9789.32,
+  "labour": 11763.49
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2023-12",
+  "part": 37077.74,
+  "labour": 10608.12
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-01",
+  "part": 15299.35,
+  "labour": 7578.54
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-02",
+  "part": 4221.25,
+  "labour": 2317.84
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-03",
+  "part": 10861.83,
+  "labour": 9541.52
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-04",
+  "part": 13631.3,
+  "labour": 8502.68
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-05",
+  "part": 29556.17,
+  "labour": 21377.56
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-06",
+  "part": 9895.04,
+  "labour": 5774.13
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-07",
+  "part": 27614.620000000003,
+  "labour": 30158.7
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-08",
+  "part": 14663.510000000002,
+  "labour": 7467.16
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-09",
+  "part": 29991.28,
+  "labour": 10064.09
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-10",
+  "part": 11958.57,
+  "labour": 4991.41
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-11",
+  "part": 27161.66,
+  "labour": 6348.57
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2024-12",
+  "part": 36255.3,
+  "labour": 17460.079999999998
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-01",
+  "part": 22903.23,
+  "labour": 21879.23
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-02",
+  "part": 33209.32,
+  "labour": 12110.91
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-03",
+  "part": 44399.94,
+  "labour": 17721.79
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-04",
+  "part": 63345.21,
+  "labour": 21721.03
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-05",
+  "part": 46662.27,
+  "labour": 23132.969999999998
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-06",
+  "part": 30361.87,
+  "labour": 19664.510000000002
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-07",
+  "part": 11082.91,
+  "labour": 6531.84
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-08",
+  "part": 39767.47,
+  "labour": 14746.64
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-09",
+  "part": 29052.18,
+  "labour": 28127.53
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-10",
+  "part": 39948.350000000006,
+  "labour": 21545.35
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-11",
+  "part": 43244.24,
+  "labour": 7523.99
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "month": "2025-12",
+  "part": 14177.18,
+  "labour": 15606.81
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-01",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-02",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-03",
+  "part": 32673.04,
+  "labour": 11508.130000000001
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-04",
+  "part": 12215.85,
+  "labour": 1100.9099999999999
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-05",
+  "part": 13945.57,
+  "labour": 14177.73
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-06",
+  "part": 0.0,
+  "labour": 7683.01
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-07",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-08",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-09",
+  "part": 25790.04,
+  "labour": 8564.710000000001
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-10",
+  "part": 29937.61,
+  "labour": 13007.830000000002
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-11",
+  "part": 9789.32,
+  "labour": 11763.49
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "month": "2023-12",
+  "part": 37077.74,
+  "labour": 10608.12
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-01",
+  "part": 15299.35,
+  "labour": 7578.54
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-02",
+  "part": 4221.25,
+  "labour": 2317.84
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-03",
+  "part": 10861.83,
+  "labour": 9541.52
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-04",
+  "part": 13631.3,
+  "labour": 8502.68
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-05",
+  "part": 29556.17,
+  "labour": 21377.56
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-06",
+  "part": 9895.04,
+  "labour": 5774.13
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-07",
+  "part": 27614.620000000003,
+  "labour": 30158.7
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-08",
+  "part": 14663.510000000002,
+  "labour": 7467.16
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-09",
+  "part": 29991.28,
+  "labour": 10064.09
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-10",
+  "part": 11958.57,
+  "labour": 4991.41
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-11",
+  "part": 27161.66,
+  "labour": 6348.57
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "month": "2024-12",
+  "part": 36255.3,
+  "labour": 17460.079999999998
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-01",
+  "part": 22903.23,
+  "labour": 21879.23
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-02",
+  "part": 33209.32,
+  "labour": 12110.91
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-03",
+  "part": 44399.94,
+  "labour": 17721.79
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-04",
+  "part": 63345.21,
+  "labour": 21721.03
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-05",
+  "part": 46662.27,
+  "labour": 23132.969999999998
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-06",
+  "part": 30361.87,
+  "labour": 19664.510000000002
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-07",
+  "part": 11082.91,
+  "labour": 6531.84
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-08",
+  "part": 39767.47,
+  "labour": 14746.64
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-09",
+  "part": 29052.18,
+  "labour": 28127.53
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-10",
+  "part": 39948.350000000006,
+  "labour": 21545.35
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-11",
+  "part": 43244.24,
+  "labour": 7523.99
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "month": "2025-12",
+  "part": 14177.18,
+  "labour": 15606.81
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-01",
+  "part": 1742.96,
+  "labour": 1156.17
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-02",
+  "part": 4498.32,
+  "labour": 11551.92
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-03",
+  "part": 24072.67,
+  "labour": 3025.87
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-04",
+  "part": 25489.309999999998,
+  "labour": 2069.38
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-05",
+  "part": 3811.3,
+  "labour": 4223.39
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-06",
+  "part": 0.0,
+  "labour": 226.43
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-07",
+  "part": 643.6,
+  "labour": 787.95
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-08",
+  "part": 20803.4,
+  "labour": 17619.64
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-09",
+  "part": 52677.479999999996,
+  "labour": 9169.83
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-10",
+  "part": 43745.149999999994,
+  "labour": 21042.09
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-11",
+  "part": 22552.14,
+  "labour": 9731.53
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2023-12",
+  "part": 42379.229999999996,
+  "labour": 22930.010000000002
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-01",
+  "part": 21914.28,
+  "labour": 5599.41
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-02",
+  "part": 26576.98,
+  "labour": 17901.87
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-03",
+  "part": 26672.52,
+  "labour": 3110.01
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-04",
+  "part": 25546.53,
+  "labour": 18033.32
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-05",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-06",
+  "part": 10655.23,
+  "labour": 10876.72
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-07",
+  "part": 20320.56,
+  "labour": 6189.13
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-08",
+  "part": 64114.05,
+  "labour": 31291.53
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-09",
+  "part": 31799.31,
+  "labour": 10266.29
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-10",
+  "part": 61238.08,
+  "labour": 23092.54
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-11",
+  "part": 41349.73,
+  "labour": 16310.22
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2024-12",
+  "part": 56493.44,
+  "labour": 31316.82
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-01",
+  "part": 17275.239999999998,
+  "labour": 26968.440000000002
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-02",
+  "part": 113470.91,
+  "labour": 35562.06
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-03",
+  "part": 49164.15,
+  "labour": 30443.03
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-04",
+  "part": 28207.9,
+  "labour": 6227.45
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-05",
+  "part": 66643.83,
+  "labour": 26959.48
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-06",
+  "part": 52012.58,
+  "labour": 32621.399999999998
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-07",
+  "part": 35814.89,
+  "labour": 19877.86
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-08",
+  "part": 43495.64,
+  "labour": 26369.02
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-09",
+  "part": 58489.23,
+  "labour": 30808.05
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-10",
+  "part": 12727.000000000002,
+  "labour": 10640.82
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-11",
+  "part": 31346.09,
+  "labour": 10193.68
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "month": "2025-12",
+  "part": 33319.590000000004,
+  "labour": 29284.03
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-01",
+  "part": 1742.96,
+  "labour": 1156.17
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-02",
+  "part": 4498.32,
+  "labour": 11551.92
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-03",
+  "part": 24072.67,
+  "labour": 3025.87
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-04",
+  "part": 25489.309999999998,
+  "labour": 2069.38
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-05",
+  "part": 3811.3,
+  "labour": 4223.39
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-06",
+  "part": 0.0,
+  "labour": 226.43
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-07",
+  "part": 643.6,
+  "labour": 787.95
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-08",
+  "part": 20803.4,
+  "labour": 17619.64
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-09",
+  "part": 52677.479999999996,
+  "labour": 9169.83
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-10",
+  "part": 43745.149999999994,
+  "labour": 21042.09
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-11",
+  "part": 22552.14,
+  "labour": 9731.53
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "month": "2023-12",
+  "part": 42379.229999999996,
+  "labour": 22930.010000000002
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-01",
+  "part": 21914.28,
+  "labour": 5599.41
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-02",
+  "part": 26576.98,
+  "labour": 17901.87
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-03",
+  "part": 26672.52,
+  "labour": 3110.01
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-04",
+  "part": 25546.53,
+  "labour": 18033.32
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-05",
+  "part": 0.0,
+  "labour": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-06",
+  "part": 10655.23,
+  "labour": 10876.72
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-07",
+  "part": 20320.56,
+  "labour": 6189.13
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-08",
+  "part": 64114.05,
+  "labour": 31291.53
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-09",
+  "part": 31799.31,
+  "labour": 10266.29
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-10",
+  "part": 61238.08,
+  "labour": 23092.54
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-11",
+  "part": 41349.73,
+  "labour": 16310.22
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "month": "2024-12",
+  "part": 56493.44,
+  "labour": 31316.82
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-01",
+  "part": 17275.239999999998,
+  "labour": 26968.440000000002
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-02",
+  "part": 113470.91,
+  "labour": 35562.06
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-03",
+  "part": 49164.15,
+  "labour": 30443.03
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-04",
+  "part": 28207.9,
+  "labour": 6227.45
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-05",
+  "part": 66643.83,
+  "labour": 26959.48
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-06",
+  "part": 52012.58,
+  "labour": 32621.399999999998
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-07",
+  "part": 35814.89,
+  "labour": 19877.86
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-08",
+  "part": 43495.64,
+  "labour": 26369.02
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-09",
+  "part": 58489.23,
+  "labour": 30808.05
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-10",
+  "part": 12727.000000000002,
+  "labour": 10640.82
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-11",
+  "part": 31346.09,
+  "labour": 10193.68
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "month": "2025-12",
+  "part": 33319.590000000004,
+  "labour": 29284.03
+ }
+]

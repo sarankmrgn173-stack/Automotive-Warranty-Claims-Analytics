@@ -1,0 +1,6050 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 17
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 18
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 21
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 22
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 21
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 18
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 17
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 21
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 22
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 21
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 13
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 5
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 5
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-07",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Brake",
+  "quarter": "2023-10",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-01",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Clutch",
+  "quarter": "2023-10",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "EATS",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-04",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Electrical",
+  "quarter": "2023-10",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-01",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-07",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Engine",
+  "quarter": "2023-10",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-01",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-04",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Steering",
+  "quarter": "2023-10",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Brake",
+  "quarter": "2024-10",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-01",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-07",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Clutch",
+  "quarter": "2024-10",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-01",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-04",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "EATS",
+  "quarter": "2024-10",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-07",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Electrical",
+  "quarter": "2024-10",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-01",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Engine",
+  "quarter": "2024-10",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-01",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-04",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-07",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Steering",
+  "quarter": "2024-10",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Brake",
+  "quarter": "2025-10",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-01",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-04",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-07",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Clutch",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-04",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-07",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "EATS",
+  "quarter": "2025-10",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-01",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-04",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-07",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Electrical",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-01",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-04",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-07",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Engine",
+  "quarter": "2025-10",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-01",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-04",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-07",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Steering",
+  "quarter": "2025-10",
+  "claims": 1
+ }
+]

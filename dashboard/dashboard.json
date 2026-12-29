@@ -1,0 +1,1076 @@
+{
+ "title": "Warranty claims rose 38% to 341 in 2025, and 65% of affected vehicles came back with another claim.",
+ "eyebrow": "Warranty claims analytics \u00b7 719 claims \u00b7 Jan 2023 \u2013 Dec 2025 \u00b7 portfolio project",
+ "subtitle": "Six views from executive overview to repeat claims. Generic model and dealer names used \u2014 not affiliated with any organization; sample data for portfolio & learning. Sales figures are simulated from claim rates. Region and Year tabs focus every chart that can be split.",
+ "data_as_of": "2025-12-27T00:00:00Z",
+ "theme": "midnight",
+ "sources": [
+  {
+   "id": "xlsx",
+   "label": "WARRANTY DATA.xlsx, sheet \"Failure Data\" \u00b7 Generic model names used \u2014 not affiliated with any organization | Sample data for portfolio & learning"
+  },
+  {
+   "id": "sim",
+   "label": "Simulated Sales Data \u2014 derived from claim rates, for analytical illustration only (assumed 3\u20135% claim rate per model, assumed $26k\u2013$92k price tiers)"
+  }
+ ],
+ "filters": [
+  {
+   "id": "region",
+   "type": "tabs",
+   "label": "Region",
+   "field": "region",
+   "options": [
+    "All",
+    "Central",
+    "East",
+    "North",
+    "South",
+    "West"
+   ],
+   "default": "All",
+   "applies_to": [
+    "kpi_claims",
+    "kpi_cost",
+    "kpi_avg",
+    "kpi_vehicles",
+    "kpi_repeat",
+    "kpi_labour",
+    "claims_trend",
+    "cost_mix",
+    "top_models",
+    "yearly_summary",
+    "cost_trend",
+    "cost_by_model",
+    "part_vs_labour",
+    "cost_by_vertical",
+    "cost_hist",
+    "top_codes",
+    "vertical_claims",
+    "heat_vertical_model",
+    "avg_cost_vertical",
+    "vertical_trend",
+    "model_table",
+    "seasonality",
+    "yoy_table",
+    "repeat_ring",
+    "claims_per_vehicle",
+    "repeat_by_model",
+    "repeat_by_vertical",
+    "kpi_units",
+    "kpi_wpct",
+    "sales_rev",
+    "sales_ratio",
+    "sales_bubble"
+   ]
+  },
+  {
+   "id": "year",
+   "type": "tabs",
+   "label": "Year",
+   "field": "year",
+   "options": [
+    "All",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "default": "All",
+   "applies_to": [
+    "kpi_claims",
+    "kpi_cost",
+    "kpi_avg",
+    "kpi_vehicles",
+    "kpi_repeat",
+    "kpi_labour",
+    "claims_trend",
+    "cost_mix",
+    "top_models",
+    "cost_trend",
+    "cost_by_model",
+    "part_vs_labour",
+    "cost_by_vertical",
+    "cost_hist",
+    "top_codes",
+    "vertical_claims",
+    "heat_vertical_model",
+    "avg_cost_vertical",
+    "vertical_trend",
+    "model_table",
+    "repeat_ring",
+    "claims_per_vehicle",
+    "repeat_by_model",
+    "repeat_by_vertical",
+    "region_claims",
+    "region_avg",
+    "heat_region_vertical",
+    "kpi_units",
+    "kpi_wpct",
+    "sales_rev",
+    "sales_ratio",
+    "sales_bubble",
+    "region_sales"
+   ]
+  }
+ ],
+ "colors": {
+  "Part cost": "accent-3",
+  "Labour cost": "accent",
+  "Claims": "accent-3",
+  "Cost": "accent-3",
+  "Holt trend": "accent",
+  "Above network avg": "neg",
+  "Below network avg": "pos"
+ },
+ "sections": [
+  {
+   "id": "overview",
+   "title": "1 \u00b7 Executive overview",
+   "subtitle": "Volume, cost mix, leading models and the year-by-year picture",
+   "tiles": [
+    "claims_trend",
+    "cost_mix",
+    "top_models",
+    "yearly_summary",
+    "sales_rev"
+   ]
+  },
+  {
+   "id": "cost",
+   "title": "2 \u00b7 Warranty cost analysis",
+   "subtitle": "Where the money goes: models, systems, parts vs labour",
+   "tiles": [
+    "cost_trend",
+    "cost_by_model",
+    "part_vs_labour",
+    "cost_by_vertical",
+    "cost_hist",
+    "sales_ratio"
+   ]
+  },
+  {
+   "id": "failure",
+   "title": "3 \u00b7 Failure & component analysis",
+   "subtitle": "Which codes and systems fail, on which models",
+   "tiles": [
+    "top_codes",
+    "vertical_claims",
+    "heat_vertical_model",
+    "avg_cost_vertical",
+    "vertical_trend"
+   ]
+  },
+  {
+   "id": "vehicle",
+   "title": "4 \u00b7 Vehicle, regional & dealer performance",
+   "subtitle": "Model scorecard, regions and dealers",
+   "tiles": [
+    "model_table",
+    "region_claims",
+    "region_avg",
+    "region_sales",
+    "heat_region_vertical",
+    "dealer_table",
+    "dealer_lollipop"
+   ]
+  },
+  {
+   "id": "forecast",
+   "title": "5 \u00b7 Trend, forecasting & seasonality",
+   "subtitle": "Simulated Forecast \u2014 for learning purposes only",
+   "tiles": [
+    "fc_claims",
+    "fc_cost",
+    "seasonality",
+    "yoy_table"
+   ]
+  },
+  {
+   "id": "repeat",
+   "title": "6 \u00b7 Repeat claims & business insights",
+   "subtitle": "Vehicles that come back, and what to do about it",
+   "tiles": [
+    "repeat_ring",
+    "claims_per_vehicle",
+    "repeat_by_model",
+    "repeat_by_vertical",
+    "sales_bubble",
+    "watch_vehicles",
+    "insights"
+   ]
+  }
+ ],
+ "asks": [
+  "Build from /home/ubuntu/Uploads/WARRANTY DATA.xlsx (sheet Failure Data)",
+  "6 pages (not 10) covering all important topics, each its own view",
+  "Page 1 Executive Overview: KPI strip (total claims, total cost, avg cost per claim, approval rate, vehicles covered, avg resolution days), monthly claim trend, claims by status donut, top 5 models, yearly summary table",
+  "Page 2 Cost: cost by model, monthly cost trend, cost by component category, avg repair vs labour cost by model, cost distribution histogram",
+  "Page 3 Failure: top 10 failing components, failure reason distribution, component \u00d7 model heatmap, avg repair cost by component, component trend",
+  "Page 4 Vehicle & regional: claims by model with per-model KPIs, claims by region, dealer performance table (claims, resolution time, cost, approval rate), top/bottom dealers",
+  "Page 5 Trend & forecast: monthly history, 6-month claims and cost forecast labelled SIMULATED (for learning purposes only), seasonality, YoY growth table",
+  "Page 6 Repeat claims: repeat rate by model, vehicles with 2+ claims (count and %), repeat claims by component, recommendations, key findings, data quality note",
+  "Global filters Year, Region, Model",
+  "Dark navy theme with gold accents; source note: Sample Warranty Claims Dataset | Created for Portfolio & Learning",
+  "Calculated fields (repeat rate, claims per vehicle, total cost) computed from raw data and noted",
+  "Replace all real model/dealer/brand names with generic ones; no reference to any real organisation; footer note 'Generic model names used \u2014 not affiliated with any organization | Sample data for portfolio & learning'",
+  "Add simulated sales data derived from failure data (units, price, revenue, warranty % of revenue, claims per 100 units), labelled as simulated; Units Sold and Warranty % of Revenue KPIs; cost vs revenue by model; sales by region; cost-to-revenue ratio analysis",
+  "Proper format and alignment, utilise the entire page width; all 6 pages visible (no collapsed sections)"
+ ],
+ "tiles": [
+  {
+   "id": "kpi_claims",
+   "type": "kpi",
+   "span": 3,
+   "data": "kpi_claims",
+   "accent": "accent-3",
+   "icon": "activity",
+   "query": "queries/p1_overview.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "kpi_cost",
+   "type": "kpi",
+   "span": 3,
+   "data": "kpi_cost",
+   "accent": "accent-3",
+   "icon": "dollar",
+   "query": "queries/p1_overview.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "kpi_avg",
+   "type": "kpi",
+   "span": 3,
+   "data": "kpi_avg",
+   "accent": "ink",
+   "icon": "chart",
+   "query": "queries/p1_overview.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "kpi_vehicles",
+   "type": "kpi",
+   "span": 3,
+   "data": "kpi_vehicles",
+   "accent": "accent",
+   "icon": "box",
+   "query": "queries/p1_overview.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "kpi_repeat",
+   "type": "kpi",
+   "span": 3,
+   "data": "kpi_repeat",
+   "accent": "neg",
+   "icon": "alert",
+   "query": "queries/p1_overview.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "kpi_labour",
+   "type": "kpi",
+   "span": 3,
+   "data": "kpi_labour",
+   "accent": "accent",
+   "icon": "clock",
+   "query": "queries/p1_overview.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "claims_trend",
+   "type": "area",
+   "span": 8,
+   "data": "claims_trend",
+   "x": "month",
+   "series": [
+    {
+     "field": "claims",
+     "label": "Claims"
+    }
+   ],
+   "end_values": true,
+   "format": "integer",
+   "title": "Monthly warranty claim volume",
+   "subtitle": "Claims per failure month, Jan 2023 \u2013 Dec 2025",
+   "insight": "Monthly claims climbed from single digits in early 2023 to 20\u201336 a month throughout 2025.",
+   "query": "queries/p1_overview.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "cost_mix",
+   "type": "donut",
+   "span": 4,
+   "data": "cost_mix",
+   "category": "category",
+   "value": "value",
+   "format": "number",
+   "center_label": "total cost",
+   "title": "Warranty cost: parts vs labour",
+   "subtitle": "Part_Cost + Labour_Cost, cost units (currency not stated in the file)",
+   "insight": "Parts make up 55% of the 6.0M warranty bill; labour the other 45%.",
+   "query": "queries/p1_overview.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "top_models",
+   "type": "bar",
+   "span": 5,
+   "data": "top_models",
+   "category": "model",
+   "value": "claims",
+   "sort": "desc",
+   "signed": false,
+   "format": "integer",
+   "title": "Top 5 vehicle models by claim count",
+   "subtitle": "Claims, selected region and year",
+   "insight": "Voyager-V1 leads with 109 claims, 16 more than Ranger-R1 in second place.",
+   "query": "queries/p1_overview.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "yearly_summary",
+   "type": "table",
+   "span": 7,
+   "data": "yearly_summary",
+   "title": "Claims and cost by year",
+   "subtitle": "Calendar year of failure \u00b7 cost in cost units (currency not stated in the file)",
+   "insight": "Cost grew faster than claims in 2025 (+44.8% vs +38.1%), so the average claim got 4.9% dearer.",
+   "columns": [
+    {
+     "field": "period",
+     "label": "Year"
+    },
+    {
+     "field": "claims",
+     "label": "Claims",
+     "format": "integer",
+     "bar": true
+    },
+    {
+     "field": "claims_yoy_txt",
+     "label": "Claims YoY"
+    },
+    {
+     "field": "vehicles",
+     "label": "Vehicles",
+     "format": "integer"
+    },
+    {
+     "field": "cost",
+     "label": "Total cost",
+     "format": "number"
+    },
+    {
+     "field": "cost_yoy_txt",
+     "label": "Cost YoY"
+    },
+    {
+     "field": "avg",
+     "label": "Avg / claim",
+     "format": "integer"
+    }
+   ],
+   "sort": {
+    "field": "period",
+    "dir": "asc"
+   },
+   "query": "queries/p1_overview.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "cost_trend",
+   "type": "area",
+   "span": 7,
+   "data": "cost_trend",
+   "x": "month",
+   "stacked": true,
+   "end_values": true,
+   "format": "number",
+   "series": [
+    {
+     "field": "part",
+     "label": "Part cost"
+    },
+    {
+     "field": "labour",
+     "label": "Labour cost"
+    }
+   ],
+   "title": "Monthly warranty cost, parts and labour",
+   "subtitle": "Stacked, cost units (currency not stated in the file)",
+   "insight": "Cost rises with volume; parts outweigh labour in 27 of the 36 months.",
+   "query": "queries/p2_cost.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "cost_by_model",
+   "type": "bar",
+   "span": 5,
+   "data": "cost_by_model",
+   "category": "model",
+   "value": "cost",
+   "sort": "desc",
+   "signed": false,
+   "format": "number",
+   "title": "Total warranty cost by vehicle model",
+   "subtitle": "cost units (currency not stated in the file)",
+   "insight": "Voyager-V1 is the costliest model at 912k; Atlas-A2 the cheapest at 469k.",
+   "query": "queries/p2_cost.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "part_vs_labour",
+   "type": "bubble",
+   "span": 7,
+   "data": "part_vs_labour",
+   "category": "model",
+   "x": "avg_part",
+   "y": "avg_labour",
+   "size": "claims",
+   "x_label": "Avg part (repair) cost per claim",
+   "y_label": "Avg labour cost per claim",
+   "size_label": "Claims",
+   "x_format": "integer",
+   "y_format": "integer",
+   "size_format": "integer",
+   "label_top": 9,
+   "title": "Avg repair (part) cost vs avg labour cost by model",
+   "subtitle": "One bubble per model \u00b7 size = claims \u00b7 guides at the medians",
+   "insight": "Ranger-R1 is the only model where labour outweighs parts per claim (3,818 vs 3,534).",
+   "query": "queries/p2_cost.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "cost_by_vertical",
+   "type": "bar",
+   "span": 5,
+   "data": "cost_by_vertical",
+   "category": "vertical",
+   "value": "cost",
+   "sort": "desc",
+   "signed": false,
+   "format": "number",
+   "title": "Warranty cost by component system",
+   "subtitle": "Vertical field, cost units (currency not stated in the file)",
+   "insight": "Clutch is the costliest system at 1.2M; Brake the cheapest at 739k.",
+   "query": "queries/p2_cost.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "cost_hist",
+   "type": "area",
+   "span": 6,
+   "data": "cost_hist",
+   "x": "bucket",
+   "series": [
+    {
+     "field": "claims",
+     "label": "Claims"
+    }
+   ],
+   "format": "integer",
+   "title": "Distribution of cost per claim",
+   "subtitle": "Claims per 2,500-unit cost band; last band holds 20k+ (band width is a display choice)",
+   "insight": "Most claims cost 2.5k\u20137.5k (284 of 719), but a long tail of 108 claims runs above 15k.",
+   "query": "queries/p2_cost.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "top_codes",
+   "type": "bar",
+   "span": 6,
+   "data": "top_codes",
+   "category": "code",
+   "value": "claims",
+   "sort": "desc",
+   "signed": false,
+   "format": "integer",
+   "title": "Top 10 failing complaint codes",
+   "subtitle": "Complaint_Code \u00b7 component system, by claims",
+   "insight": "C013 (Clutch) is the most frequent failure with 25 claims; clutch codes hold two of the top three spots.",
+   "query": "queries/p3_failure.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "vertical_claims",
+   "type": "bar",
+   "span": 6,
+   "data": "vertical_claims",
+   "category": "vertical",
+   "value": "claims",
+   "sort": "desc",
+   "signed": false,
+   "format": "integer",
+   "title": "Failure distribution by component system",
+   "subtitle": "Claims per Vertical (6 systems)",
+   "insight": "Clutch (142) and Electrical (135) lead; Brake is lowest at 94 claims.",
+   "query": "queries/p3_failure.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "heat_vertical_model",
+   "type": "heatmap",
+   "span": 7,
+   "data": "heat_vertical_model",
+   "x": "model",
+   "y": "vertical",
+   "value": "claims",
+   "format": "integer",
+   "x_label": "Model",
+   "y_label": "Component",
+   "title": "Component \u00d7 model failure matrix",
+   "subtitle": "Claim counts (no fleet size in the file, so rates per built vehicle cannot be computed)",
+   "insight": "Voyager-V2 clutch (27) and Voyager-V1 steering (24) are the hottest model-component pairs.",
+   "query": "queries/p3_failure.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "avg_cost_vertical",
+   "type": "bar",
+   "span": 5,
+   "data": "avg_cost_vertical",
+   "category": "vertical",
+   "value": "avg_cost",
+   "sort": "desc",
+   "signed": false,
+   "format": "integer",
+   "title": "Avg repair cost per claim by component",
+   "subtitle": "Part + labour, cost units (currency not stated in the file)",
+   "insight": "Clutch claims are the dearest at 8,776 on average; Engine the cheapest at 7,696.",
+   "query": "queries/p3_failure.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "vertical_trend",
+   "type": "small_multiples",
+   "span": 12,
+   "data": "vertical_trend",
+   "facet": "vertical",
+   "x": "quarter",
+   "value": "claims",
+   "format": "integer",
+   "title": "Quarterly claims trend by component system",
+   "subtitle": "Claims per quarter (x label = first month of the quarter) \u00b7 shared y-axis",
+   "insight": "Every system at least doubled between the first and last four quarters; Brake tripled (16 \u2192 49 claims).",
+   "query": "queries/p3_failure.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "model_table",
+   "type": "table",
+   "span": 12,
+   "data": "model_table",
+   "title": "Vehicle model scorecard",
+   "subtitle": "Claims per vehicle and repeat rate are calculated fields \u00b7 cost in cost units (currency not stated in the file)",
+   "insight": "Ranger-R1 averages 2.5 claims per affected vehicle, the highest; Atlas-A2 is lowest at 1.8.",
+   "columns": [
+    {
+     "field": "model",
+     "label": "Model"
+    },
+    {
+     "field": "claims",
+     "label": "Claims",
+     "format": "integer",
+     "bar": true
+    },
+    {
+     "field": "vehicles",
+     "label": "Vehicles",
+     "format": "integer"
+    },
+    {
+     "field": "claims_per_vehicle",
+     "label": "Claims / vehicle",
+     "format": "number"
+    },
+    {
+     "field": "cost",
+     "label": "Total cost",
+     "format": "number"
+    },
+    {
+     "field": "avg",
+     "label": "Avg / claim",
+     "format": "integer"
+    },
+    {
+     "field": "repeat",
+     "label": "Repeat-vehicle rate",
+     "format": "percent"
+    }
+   ],
+   "sort": {
+    "field": "claims",
+    "dir": "desc"
+   },
+   "query": "queries/p4_vehicle_region.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "region_claims",
+   "type": "bar",
+   "span": 6,
+   "data": "region_claims",
+   "category": "region",
+   "value": "claims",
+   "sort": "desc",
+   "signed": false,
+   "format": "integer",
+   "title": "Claims by region",
+   "subtitle": "Failure_Region \u00b7 follows the Year filter",
+   "insight": "Central logs the most claims (180); South the fewest (113).",
+   "query": "queries/p4_vehicle_region.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "region_avg",
+   "type": "bar",
+   "span": 6,
+   "data": "region_claims",
+   "category": "region",
+   "value": "avg",
+   "sort": "desc",
+   "signed": false,
+   "format": "integer",
+   "title": "Avg cost per claim by region",
+   "subtitle": "cost units (currency not stated in the file) \u00b7 follows the Year filter",
+   "insight": "West, South and Central average about 11k per claim \u2014 nearly 3\u00d7 East and North (about 4k).",
+   "query": "queries/p4_vehicle_region.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "heat_region_vertical",
+   "type": "heatmap",
+   "span": 6,
+   "data": "heat_region_vertical",
+   "x": "vertical",
+   "y": "region",
+   "value": "claims",
+   "format": "integer",
+   "x_label": "Component",
+   "y_label": "Region",
+   "title": "Region \u00d7 component claims",
+   "subtitle": "Claim counts \u00b7 follows the Year filter",
+   "insight": "Central clutch (39) and West electrical (33) are the biggest regional hot spots.",
+   "query": "queries/p4_vehicle_region.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "dealer_table",
+   "type": "table",
+   "span": 7,
+   "data": "dealer_top",
+   "title": "Dealer performance",
+   "subtitle": "25 busiest dealers (4+ claims), 2023\u20132025 \u00b7 the file has no approval status or resolution dates, so those measures are not shown",
+   "insight": "Central Motor Yard and Sunrise Vehicle Clinic handled the most claims (6 each), both close to the network average cost.",
+   "columns": [
+    {
+     "field": "dealer",
+     "label": "Dealer"
+    },
+    {
+     "field": "main_region",
+     "label": "Main region"
+    },
+    {
+     "field": "claims",
+     "label": "Claims",
+     "format": "integer",
+     "bar": true
+    },
+    {
+     "field": "cost",
+     "label": "Total cost",
+     "format": "number"
+    },
+    {
+     "field": "avg",
+     "label": "Avg / claim",
+     "format": "integer"
+    },
+    {
+     "field": "labour_share",
+     "label": "Labour share",
+     "format": "percent"
+    },
+    {
+     "field": "top_component",
+     "label": "Top component"
+    }
+   ],
+   "sort": {
+    "field": "claims",
+    "dir": "desc"
+   },
+   "query": "queries/p4_vehicle_region.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "dealer_lollipop",
+   "type": "lollipop",
+   "span": 5,
+   "data": "dealer_table",
+   "category": "dealer",
+   "value": "vs_network",
+   "color": "flag",
+   "format": "percent_delta",
+   "limit": 14,
+   "title": "Top and bottom dealers by cost per claim",
+   "subtitle": "Avg cost per claim vs network average \u00b7 dealers with 3+ claims",
+   "insight": "Silver Line Motors and Oakwood Vehicle Clinic average more than double the network cost per claim (+114%, +113%); the cheapest run 64% below.",
+   "query": "queries/p4_vehicle_region.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "fc_claims",
+   "type": "area",
+   "span": 6,
+   "data": "fc_claims",
+   "x": "month",
+   "format": "integer",
+   "series": [
+    {
+     "field": "value",
+     "label": "Claims"
+    },
+    {
+     "field": "trend",
+     "label": "Holt trend"
+    }
+   ],
+   "bands": [
+    {
+     "from": "2026-01",
+     "to": "2026-06",
+     "label": "SIMULATED FORECAST"
+    }
+   ],
+   "title": "Monthly claims with 6-month simulated forecast",
+   "subtitle": "Simulated Forecast \u2014 for learning purposes only \u00b7 Holt linear smoothing, Jan\u2013Jun 2026",
+   "insight": "The simulated forecast holds near 23\u201325 claims a month for Jan\u2013Jun 2026, below the 2025 average of about 28.",
+   "query": "queries/p5_forecast.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "fc_cost",
+   "type": "area",
+   "span": 6,
+   "data": "fc_cost",
+   "x": "month",
+   "format": "number",
+   "series": [
+    {
+     "field": "value",
+     "label": "Cost"
+    },
+    {
+     "field": "trend",
+     "label": "Holt trend"
+    }
+   ],
+   "bands": [
+    {
+     "from": "2026-01",
+     "to": "2026-06",
+     "label": "SIMULATED FORECAST"
+    }
+   ],
+   "title": "Monthly warranty cost with 6-month simulated forecast",
+   "subtitle": "Simulated Forecast \u2014 for learning purposes only \u00b7 cost units (currency not stated in the file)",
+   "insight": "Simulated cost eases from 179k in Jan 2026 to 122k by Jun 2026 as the model extends the late-2025 slowdown.",
+   "query": "queries/p5_forecast.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "seasonality",
+   "type": "heatmap",
+   "span": 7,
+   "data": "seasonality",
+   "x": "mon",
+   "y": "period",
+   "value": "claims",
+   "format": "integer",
+   "x_label": "Month of failure",
+   "y_label": "Year",
+   "title": "Seasonal pattern: claims by month of year",
+   "subtitle": "Claims per calendar month \u00b7 follows the Region filter",
+   "insight": "October was the peak month in 2023 and 2024; across all three years Sep\u2013Oct run 21\u201327% above an average month.",
+   "query": "queries/p5_forecast.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "yoy_table",
+   "type": "table",
+   "span": 5,
+   "data": "yoy_table",
+   "title": "Year-over-year growth",
+   "subtitle": "Calendar years \u00b7 cost in cost units (currency not stated in the file)",
+   "insight": "Claim growth slowed from +88.5% in 2024 to +38.1% in 2025, while cost growth only eased to +44.8%.",
+   "columns": [
+    {
+     "field": "period",
+     "label": "Year"
+    },
+    {
+     "field": "claims",
+     "label": "Claims",
+     "format": "integer"
+    },
+    {
+     "field": "claims_yoy_txt",
+     "label": "Claims YoY"
+    },
+    {
+     "field": "cost",
+     "label": "Cost",
+     "format": "number"
+    },
+    {
+     "field": "cost_yoy_txt",
+     "label": "Cost YoY"
+    },
+    {
+     "field": "avg_yoy_txt",
+     "label": "Avg / claim YoY"
+    }
+   ],
+   "sort": {
+    "field": "period",
+    "dir": "asc"
+   },
+   "query": "queries/p5_forecast.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "repeat_ring",
+   "type": "ring",
+   "span": 3,
+   "data": "repeat_ring",
+   "accent": "neg",
+   "title": "Vehicles with 2+ claims",
+   "subtitle": "Share of vehicles with a claim",
+   "insight": "211 of 323 vehicles (65%) filed more than one claim.",
+   "query": "queries/p6_repeat.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "claims_per_vehicle",
+   "type": "donut",
+   "span": 4,
+   "data": "claims_per_vehicle",
+   "category": "band",
+   "value": "vehicles",
+   "format": "integer",
+   "center_label": "vehicles",
+   "title": "Vehicles by number of claims",
+   "subtitle": "Chassis_ID counted once per period",
+   "insight": "49 vehicles have filed 4 or more claims.",
+   "query": "queries/p6_repeat.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "repeat_by_model",
+   "type": "bar",
+   "span": 5,
+   "data": "repeat_by_model",
+   "category": "model",
+   "value": "repeat",
+   "sort": "desc",
+   "signed": false,
+   "format": "percent",
+   "title": "Repeat-claim rate by vehicle model",
+   "subtitle": "Share of a model's claiming vehicles with 2+ claims",
+   "insight": "Titan-X1 has the highest repeat-vehicle rate at 73%; Atlas-A2 the lowest at 53%.",
+   "query": "queries/p6_repeat.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "repeat_by_vertical",
+   "type": "bar",
+   "span": 5,
+   "data": "repeat_by_vertical",
+   "category": "vertical",
+   "value": "repeat_rate",
+   "sort": "desc",
+   "signed": false,
+   "format": "percent",
+   "title": "Repeat failures by component system",
+   "subtitle": "Share of claims on a vehicle already repaired for the same system",
+   "insight": "21% of Electrical claims are repeats on the same vehicle \u2014 nearly 3\u00d7 the Brake rate (7%).",
+   "query": "queries/p6_repeat.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "watch_vehicles",
+   "type": "table",
+   "span": 7,
+   "data": "watch_vehicles",
+   "title": "Vehicle watch-list: 5+ claims",
+   "subtitle": "All regions, 2023\u20132025 \u00b7 cost in cost units (currency not stated in the file)",
+   "insight": "17 vehicles have 5+ claims; CHS000097, CHS000160 and CHS000363 lead with 6 each.",
+   "columns": [
+    {
+     "field": "chassis",
+     "label": "Chassis"
+    },
+    {
+     "field": "model",
+     "label": "Model"
+    },
+    {
+     "field": "mfg_year",
+     "label": "Built"
+    },
+    {
+     "field": "claims",
+     "label": "Claims",
+     "format": "integer",
+     "bar": true
+    },
+    {
+     "field": "cost",
+     "label": "Total cost",
+     "format": "number"
+    },
+    {
+     "field": "repeat_failures",
+     "label": "Repeat failures",
+     "format": "integer"
+    },
+    {
+     "field": "status",
+     "label": "Status",
+     "format": "status",
+     "status_map": {
+      "at-risk": {
+       "tone": "at-risk",
+       "label": "6 claims"
+      },
+      "watch": {
+       "tone": "watch",
+       "label": "5 claims"
+      }
+     }
+    }
+   ],
+   "sort": {
+    "field": "claims",
+    "dir": "desc"
+   },
+   "query": "queries/p6_repeat.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "insights",
+   "type": "table",
+   "span": 12,
+   "data": "insights",
+   "title": "Key findings & business recommendations",
+   "subtitle": "Generated from the data \u00b7 Sample dataset created for portfolio/learning \u2014 not actual business data",
+   "insight": "Cost concentration in West and South and repeat electrical failures are the two biggest levers.",
+   "columns": [
+    {
+     "field": "theme",
+     "label": "Theme"
+    },
+    {
+     "field": "finding",
+     "label": "Finding"
+    },
+    {
+     "field": "action",
+     "label": "Recommended action"
+    }
+   ],
+   "query": "queries/insights.py",
+   "source": "xlsx"
+  },
+  {
+   "id": "kpi_units",
+   "type": "kpi",
+   "span": 3,
+   "data": "kpi_units",
+   "icon": "cart",
+   "accent": "accent-2",
+   "source": "sim",
+   "query": "queries/p7_sales.py"
+  },
+  {
+   "id": "kpi_wpct",
+   "type": "kpi",
+   "span": 3,
+   "data": "kpi_wpct",
+   "icon": "percent",
+   "source": "sim",
+   "query": "queries/p7_sales.py"
+  },
+  {
+   "id": "sales_rev",
+   "type": "bar",
+   "span": 12,
+   "data": "sales_model",
+   "category": "model",
+   "value": "revenue_m",
+   "sort": "desc",
+   "unit": "$M",
+   "source": "sim",
+   "query": "queries/p7_sales.py",
+   "title": "Simulated revenue by model",
+   "subtitle": "Simulated Sales Data \u2014 derived from claim rates, for analytical illustration only \u00b7 $M, all years",
+   "insight": "Titan-X1 brings in the most simulated revenue at $233M on 2,533 units."
+  },
+  {
+   "id": "sales_ratio",
+   "type": "lollipop",
+   "span": 6,
+   "data": "sales_model",
+   "category": "model",
+   "value": "cost_pct",
+   "format": "percent",
+   "source": "sim",
+   "query": "queries/p7_sales.py",
+   "title": "Warranty cost as % of revenue, by model",
+   "subtitle": "Simulated Sales Data \u2014 derived from claim rates, for analytical illustration only \u00b7 cost units treated as $",
+   "insight": "Cruiser-C2 spends 1.6% of revenue on warranty, 6\u00d7 Titan-X1 (0.27%)."
+  },
+  {
+   "id": "sales_bubble",
+   "type": "bubble",
+   "span": 12,
+   "data": "sales_model",
+   "category": "model",
+   "x": "claims_per_100",
+   "y": "cost_pct",
+   "size": "revenue_m",
+   "x_label": "Claims per 100 units sold",
+   "y_label": "Warranty cost % of revenue",
+   "size_label": "Revenue $M",
+   "x_format": "number",
+   "y_format": "percent",
+   "size_format": "number",
+   "label_top": 9,
+   "source": "sim",
+   "query": "queries/p7_sales.py",
+   "title": "Cost-to-revenue ratio vs failure rate",
+   "subtitle": "Simulated Sales Data \u2014 derived from claim rates, for analytical illustration only \u00b7 bubble = revenue",
+   "insight": "Light-duty models with high claim rates (Cruiser-C2) carry the heaviest warranty burden relative to revenue; heavy Titan models stay below 0.4%."
+  },
+  {
+   "id": "region_sales",
+   "type": "bar",
+   "span": 6,
+   "data": "region_sales",
+   "category": "region_name",
+   "value": "units",
+   "sort": "desc",
+   "format": "integer",
+   "source": "sim",
+   "query": "queries/p7_sales.py",
+   "title": "Sales volume by region (simulated)",
+   "subtitle": "Simulated Sales Data \u2014 derived from claim rates, for analytical illustration only \u00b7 units",
+   "insight": "Central sells the most simulated units (4,628); South the fewest (2,875)."
+  }
+ ]
+}

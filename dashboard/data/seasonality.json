@@ -1,0 +1,1298 @@
+[
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Jan",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Feb",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Mar",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Apr",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "May",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Jun",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Jul",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Aug",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Sep",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Oct",
+  "claims": 19
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Nov",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "period": "2023",
+  "mon": "Dec",
+  "claims": 17
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Jan",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Feb",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Mar",
+  "claims": 18
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Apr",
+  "claims": 19
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "May",
+  "claims": 21
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Jun",
+  "claims": 17
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Jul",
+  "claims": 24
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Aug",
+  "claims": 27
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Sep",
+  "claims": 25
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Oct",
+  "claims": 28
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Nov",
+  "claims": 17
+ },
+ {
+  "region": "All",
+  "period": "2024",
+  "mon": "Dec",
+  "claims": 19
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Jan",
+  "claims": 32
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Feb",
+  "claims": 36
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Mar",
+  "claims": 31
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Apr",
+  "claims": 28
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "May",
+  "claims": 31
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Jun",
+  "claims": 26
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Jul",
+  "claims": 26
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Aug",
+  "claims": 26
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Sep",
+  "claims": 30
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Oct",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Nov",
+  "claims": 31
+ },
+ {
+  "region": "All",
+  "period": "2025",
+  "mon": "Dec",
+  "claims": 24
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Jan",
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Feb",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Mar",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Apr",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "May",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Jun",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Jul",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Aug",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Sep",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Oct",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Nov",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "period": "2023",
+  "mon": "Dec",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Jan",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Feb",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Mar",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Apr",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "May",
+  "claims": 8
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Jun",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Jul",
+  "claims": 10
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Aug",
+  "claims": 10
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Sep",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Oct",
+  "claims": 8
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Nov",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "period": "2024",
+  "mon": "Dec",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Jan",
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Feb",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Mar",
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Apr",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "May",
+  "claims": 10
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Jun",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Jul",
+  "claims": 8
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Aug",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Sep",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Oct",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Nov",
+  "claims": 11
+ },
+ {
+  "region": "Central",
+  "period": "2025",
+  "mon": "Dec",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Jan",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Feb",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Mar",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Apr",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "May",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Jun",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Jul",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Aug",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Sep",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Oct",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Nov",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "period": "2023",
+  "mon": "Dec",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Jan",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Feb",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Mar",
+  "claims": 7
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Apr",
+  "claims": 5
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "May",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Jun",
+  "claims": 7
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Jul",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Aug",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Sep",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Oct",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Nov",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "period": "2024",
+  "mon": "Dec",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Jan",
+  "claims": 5
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Feb",
+  "claims": 7
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Mar",
+  "claims": 5
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Apr",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "May",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Jun",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Jul",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Aug",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Sep",
+  "claims": 8
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Oct",
+  "claims": 5
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Nov",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "period": "2025",
+  "mon": "Dec",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Jan",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Feb",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Mar",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Apr",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "May",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Jun",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Jul",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Aug",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Sep",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Oct",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Nov",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "period": "2023",
+  "mon": "Dec",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Jan",
+  "claims": 9
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Feb",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Mar",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Apr",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "May",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Jun",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Jul",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Aug",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Sep",
+  "claims": 8
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Oct",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Nov",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "period": "2024",
+  "mon": "Dec",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Jan",
+  "claims": 10
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Feb",
+  "claims": 8
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Mar",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Apr",
+  "claims": 8
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "May",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Jun",
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Jul",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Aug",
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Sep",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Oct",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Nov",
+  "claims": 9
+ },
+ {
+  "region": "North",
+  "period": "2025",
+  "mon": "Dec",
+  "claims": 7
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Jan",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Feb",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Mar",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Apr",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "May",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Jun",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Jul",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Aug",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Sep",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Oct",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Nov",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "period": "2023",
+  "mon": "Dec",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Jan",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Feb",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Mar",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Apr",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "May",
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Jun",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Jul",
+  "claims": 7
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Aug",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Sep",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Oct",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Nov",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "period": "2024",
+  "mon": "Dec",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Jan",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Feb",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Mar",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Apr",
+  "claims": 8
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "May",
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Jun",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Jul",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Aug",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Sep",
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Oct",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Nov",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "period": "2025",
+  "mon": "Dec",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Jan",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Feb",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Mar",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Apr",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "May",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Jun",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Jul",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Aug",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Sep",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Oct",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Nov",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "period": "2023",
+  "mon": "Dec",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Jan",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Feb",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Mar",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Apr",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "May",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Jun",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Jul",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Aug",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Sep",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Oct",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Nov",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "period": "2024",
+  "mon": "Dec",
+  "claims": 8
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Jan",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Feb",
+  "claims": 11
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Mar",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Apr",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "May",
+  "claims": 8
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Jun",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Jul",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Aug",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Sep",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Oct",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Nov",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "period": "2025",
+  "mon": "Dec",
+  "claims": 5
+ }
+]

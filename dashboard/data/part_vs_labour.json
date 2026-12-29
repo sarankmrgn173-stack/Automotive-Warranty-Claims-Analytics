@@ -1,0 +1,1698 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A1",
+  "avg_part": 4883.770389610389,
+  "avg_labour": 3763.0159740259737,
+  "claims": 77
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A2",
+  "avg_part": 4497.233148148148,
+  "avg_labour": 4179.314074074074,
+  "claims": 54
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "avg_part": 4588.765476190476,
+  "avg_labour": 3177.6941666666667,
+  "claims": 84
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "avg_part": 5085.290422535211,
+  "avg_labour": 3822.9928169014083,
+  "claims": 71
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Ranger-R1",
+  "avg_part": 3533.549247311828,
+  "avg_labour": 3817.6278494623657,
+  "claims": 93
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X1",
+  "avg_part": 4288.658947368422,
+  "avg_labour": 4034.0190789473686,
+  "claims": 76
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X2",
+  "avg_part": 5044.0722857142855,
+  "avg_labour": 3437.8935714285712,
+  "claims": 70
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V1",
+  "avg_part": 4658.778165137614,
+  "avg_labour": 3711.054678899083,
+  "claims": 109
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V2",
+  "avg_part": 4813.681647058824,
+  "avg_labour": 3935.907764705882,
+  "claims": 85
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "avg_part": 7900.218461538461,
+  "avg_labour": 3468.923846153846,
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "avg_part": 5285.840769230768,
+  "avg_labour": 3690.776923076923,
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "avg_part": 4853.335,
+  "avg_labour": 1821.2564285714286,
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "avg_part": 7441.237499999999,
+  "avg_labour": 3783.1066666666666,
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "avg_part": 3754.8268749999997,
+  "avg_labour": 3216.223125,
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X1",
+  "avg_part": 2520.6510526315788,
+  "avg_labour": 4122.402631578947,
+  "claims": 19
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X2",
+  "avg_part": 5085.627272727273,
+  "avg_labour": 4048.4545454545455,
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "avg_part": 6190.950952380952,
+  "avg_labour": 3763.614761904762,
+  "claims": 21
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "avg_part": 3415.3116666666665,
+  "avg_labour": 3958.35,
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "avg_part": 4331.9474193548385,
+  "avg_labour": 4135.574838709677,
+  "claims": 31
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "avg_part": 3228.9277777777775,
+  "avg_labour": 3335.8727777777776,
+  "claims": 18
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "avg_part": 4052.1925,
+  "avg_labour": 3533.312142857143,
+  "claims": 28
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "avg_part": 4083.2488235294113,
+  "avg_labour": 3962.6952941176464,
+  "claims": 34
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "avg_part": 3539.265806451613,
+  "avg_labour": 3909.954516129032,
+  "claims": 31
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X1",
+  "avg_part": 4508.4175000000005,
+  "avg_labour": 4081.9529166666666,
+  "claims": 24
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X2",
+  "avg_part": 4412.090476190476,
+  "avg_labour": 3654.9195238095235,
+  "claims": 21
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "avg_part": 5474.9179310344825,
+  "avg_labour": 3676.7537931034485,
+  "claims": 29
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "avg_part": 4491.340967741936,
+  "avg_labour": 3435.8416129032257,
+  "claims": 31
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "avg_part": 4213.851818181819,
+  "avg_labour": 3528.8909090909087,
+  "claims": 33
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "avg_part": 5044.0852173913045,
+  "avg_labour": 5115.528260869565,
+  "claims": 23
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "avg_part": 4858.290952380952,
+  "avg_labour": 3392.761428571429,
+  "claims": 42
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "avg_part": 5317.2124,
+  "avg_labour": 3652.1428,
+  "claims": 25
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "avg_part": 3452.7306521739133,
+  "avg_labour": 3964.5919565217396,
+  "claims": 46
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X1",
+  "avg_part": 5146.778484848485,
+  "avg_labour": 3948.270606060606,
+  "claims": 33
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X2",
+  "avg_part": 5381.296315789474,
+  "avg_labour": 3141.2168421052634,
+  "claims": 38
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "avg_part": 3712.275084745763,
+  "avg_labour": 3709.2066101694913,
+  "claims": 59
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "avg_part": 5451.134047619048,
+  "avg_labour": 4298.592142857143,
+  "claims": 42
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A1",
+  "avg_part": 7453.232,
+  "avg_labour": 3871.7092,
+  "claims": 25
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A2",
+  "avg_part": 6604.249375,
+  "avg_labour": 4126.22125,
+  "claims": 16
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "avg_part": 8374.700909090909,
+  "avg_labour": 2999.6259090909093,
+  "claims": 22
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "avg_part": 8526.4,
+  "avg_labour": 3590.8233333333333,
+  "claims": 15
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Ranger-R1",
+  "avg_part": 5386.794090909091,
+  "avg_labour": 3966.0968181818184,
+  "claims": 22
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X1",
+  "avg_part": 8603.429333333333,
+  "avg_labour": 3184.966,
+  "claims": 15
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X2",
+  "avg_part": 7828.7357142857145,
+  "avg_labour": 2829.2242857142855,
+  "claims": 21
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V1",
+  "avg_part": 6698.9807692307695,
+  "avg_labour": 3950.9469230769228,
+  "claims": 26
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V2",
+  "avg_part": 6555.177777777778,
+  "avg_labour": 3766.518888888889,
+  "claims": 18
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "avg_part": 7065.287142857143,
+  "avg_labour": 4000.5242857142853,
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "avg_part": 7357.754000000001,
+  "avg_labour": 3199.662,
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "avg_part": 9865.516666666666,
+  "avg_labour": 2442.733333333333,
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "avg_part": 10228.86,
+  "avg_labour": 2561.795,
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "avg_part": 7844.363333333334,
+  "avg_labour": 5963.113333333334,
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Titan-X2",
+  "avg_part": 6319.62,
+  "avg_labour": 3349.736666666666,
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "avg_part": 9308.955,
+  "avg_labour": 5152.1525,
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "avg_part": 6183.5275,
+  "avg_labour": 2445.6925,
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "avg_part": 7333.6125,
+  "avg_labour": 3894.1000000000004,
+  "claims": 8
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "avg_part": 4311.4225,
+  "avg_labour": 3611.6525,
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "avg_part": 7976.204444444444,
+  "avg_labour": 3569.08,
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "avg_part": 6624.79125,
+  "avg_labour": 3626.0449999999996,
+  "claims": 8
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "avg_part": 6685.271111111111,
+  "avg_labour": 4243.217777777778,
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X1",
+  "avg_part": 8760.985,
+  "avg_labour": 4381.178333333333,
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X2",
+  "avg_part": 6982.473749999999,
+  "avg_labour": 2452.1412499999997,
+  "claims": 8
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "avg_part": 6135.29,
+  "avg_labour": 3507.2414285714285,
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "avg_part": 5812.6875,
+  "avg_labour": 1870.9775,
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "avg_part": 7820.489,
+  "avg_labour": 3763.626,
+  "claims": 10
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "avg_part": 7376.2185714285715,
+  "avg_labour": 5082.088571428571,
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "avg_part": 8286.103,
+  "avg_labour": 2654.185,
+  "claims": 10
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "avg_part": 10887.99,
+  "avg_labour": 3946.0800000000004,
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "avg_part": 3480.8940000000002,
+  "avg_labour": 3117.583,
+  "claims": 10
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X1",
+  "avg_part": 8498.392222222223,
+  "avg_labour": 2387.4911111111114,
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X2",
+  "avg_part": 10089.42,
+  "avg_labour": 2814.022857142857,
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "avg_part": 6266.043333333334,
+  "avg_labour": 3837.688,
+  "claims": 15
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "avg_part": 7000.834,
+  "avg_labour": 5053.066000000001,
+  "claims": 10
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A1",
+  "avg_part": 0.0,
+  "avg_labour": 3849.958,
+  "claims": 10
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A2",
+  "avg_part": 0.0,
+  "avg_labour": 3662.0,
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "avg_part": 0.0,
+  "avg_labour": 4148.245,
+  "claims": 12
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "avg_part": 0.0,
+  "avg_labour": 3769.2999999999997,
+  "claims": 17
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Ranger-R1",
+  "avg_part": 0.0,
+  "avg_labour": 3996.3173333333334,
+  "claims": 15
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X1",
+  "avg_part": 0.0,
+  "avg_labour": 4041.3542857142857,
+  "claims": 14
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X2",
+  "avg_part": 0.0,
+  "avg_labour": 4054.1336363636365,
+  "claims": 11
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V1",
+  "avg_part": 0.0,
+  "avg_labour": 3971.7045,
+  "claims": 20
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V2",
+  "avg_part": 0.0,
+  "avg_labour": 2946.697333333333,
+  "claims": 15
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "avg_part": 0.0,
+  "avg_labour": 6630.87,
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "avg_part": 0.0,
+  "avg_labour": 3239.76,
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "avg_part": 0.0,
+  "avg_labour": 2127.0733333333333,
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "avg_part": 0.0,
+  "avg_labour": 480.44,
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Titan-X1",
+  "avg_part": 0.0,
+  "avg_labour": 3484.8866666666668,
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "avg_part": 0.0,
+  "avg_labour": 2922.4,
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "avg_part": 0.0,
+  "avg_labour": 2538.7466666666664,
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "avg_part": 0.0,
+  "avg_labour": 4085.6049999999996,
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "avg_part": 0.0,
+  "avg_labour": 2586.3125,
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "avg_part": 0.0,
+  "avg_labour": 4945.393333333333,
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "avg_part": 0.0,
+  "avg_labour": 4541.344999999999,
+  "claims": 10
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "avg_part": 0.0,
+  "avg_labour": 3340.968,
+  "claims": 5
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X1",
+  "avg_part": 0.0,
+  "avg_labour": 4115.194285714286,
+  "claims": 7
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X2",
+  "avg_part": 0.0,
+  "avg_labour": 6049.433333333333,
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "avg_part": 0.0,
+  "avg_labour": 4986.8025,
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "avg_part": 0.0,
+  "avg_labour": 3826.4874999999997,
+  "claims": 8
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "avg_part": 0.0,
+  "avg_labour": 3496.4875,
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "avg_part": 0.0,
+  "avg_labour": 4995.88,
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "avg_part": 0.0,
+  "avg_labour": 4066.1771428571433,
+  "claims": 7
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "avg_part": 0.0,
+  "avg_labour": 3070.8575,
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "avg_part": 0.0,
+  "avg_labour": 4751.053333333333,
+  "claims": 9
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X1",
+  "avg_part": 0.0,
+  "avg_labour": 4329.485000000001,
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X2",
+  "avg_part": 0.0,
+  "avg_labour": 3305.89625,
+  "claims": 8
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "avg_part": 0.0,
+  "avg_labour": 3901.5138461538463,
+  "claims": 13
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "avg_part": 0.0,
+  "avg_labour": 1493.08,
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A1",
+  "avg_part": 0.0,
+  "avg_labour": 4218.355294117647,
+  "claims": 17
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A2",
+  "avg_part": 0.0,
+  "avg_labour": 5116.6925,
+  "claims": 12
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "avg_part": 0.0,
+  "avg_labour": 3165.1122222222225,
+  "claims": 18
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "avg_part": 0.0,
+  "avg_labour": 3245.6861538461535,
+  "claims": 13
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Ranger-R1",
+  "avg_part": 0.0,
+  "avg_labour": 3783.3958333333335,
+  "claims": 24
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X1",
+  "avg_part": 0.0,
+  "avg_labour": 4486.262631578948,
+  "claims": 19
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X2",
+  "avg_part": 0.0,
+  "avg_labour": 4019.52,
+  "claims": 14
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V1",
+  "avg_part": 0.0,
+  "avg_labour": 3405.191428571429,
+  "claims": 21
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V2",
+  "avg_part": 0.0,
+  "avg_labour": 4568.545333333333,
+  "claims": 15
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "avg_part": 0.0,
+  "avg_labour": 6965.22,
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "avg_part": 0.0,
+  "avg_labour": 5910.6466666666665,
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "avg_part": 0.0,
+  "avg_labour": 3474.675,
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "avg_part": 0.0,
+  "avg_labour": 3880.32,
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "avg_part": 0.0,
+  "avg_labour": 3459.1899999999996,
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Titan-X1",
+  "avg_part": 0.0,
+  "avg_labour": 4731.46375,
+  "claims": 8
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "avg_part": 0.0,
+  "avg_labour": 2216.9100000000003,
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "avg_part": 0.0,
+  "avg_labour": 6954.445,
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "avg_part": 0.0,
+  "avg_labour": 4485.372857142857,
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "avg_part": 0.0,
+  "avg_labour": 5110.963333333333,
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "avg_part": 0.0,
+  "avg_labour": 2887.177777777778,
+  "claims": 9
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "avg_part": 0.0,
+  "avg_labour": 3492.532857142857,
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "avg_part": 0.0,
+  "avg_labour": 4022.2242857142855,
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X1",
+  "avg_part": 0.0,
+  "avg_labour": 4240.5599999999995,
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X2",
+  "avg_part": 0.0,
+  "avg_labour": 4131.6925,
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "avg_part": 0.0,
+  "avg_labour": 3360.2325,
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "avg_part": 0.0,
+  "avg_labour": 4183.805,
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "avg_part": 0.0,
+  "avg_labour": 3705.467777777778,
+  "claims": 9
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "avg_part": 0.0,
+  "avg_labour": 4722.58,
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "avg_part": 0.0,
+  "avg_labour": 3434.0099999999998,
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "avg_part": 0.0,
+  "avg_labour": 2773.174,
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "avg_part": 0.0,
+  "avg_labour": 3779.1650000000004,
+  "claims": 12
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X1",
+  "avg_part": 0.0,
+  "avg_labour": 4364.08,
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X2",
+  "avg_part": 0.0,
+  "avg_labour": 3974.6510000000003,
+  "claims": 10
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "avg_part": 0.0,
+  "avg_labour": 3672.6685714285713,
+  "claims": 14
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "avg_part": 0.0,
+  "avg_labour": 4209.341111111111,
+  "claims": 9
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A1",
+  "avg_part": 5935.504545454546,
+  "avg_labour": 3036.3372727272726,
+  "claims": 11
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A2",
+  "avg_part": 5011.2225,
+  "avg_labour": 4119.2675,
+  "claims": 8
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "avg_part": 7357.6106666666665,
+  "avg_labour": 3200.2980000000002,
+  "claims": 15
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "avg_part": 9545.583333333334,
+  "avg_labour": 4490.626666666666,
+  "claims": 15
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Ranger-R1",
+  "avg_part": 6404.422307692308,
+  "avg_labour": 5044.678461538462,
+  "claims": 13
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X1",
+  "avg_part": 6495.6563636363635,
+  "avg_labour": 2983.9645454545457,
+  "claims": 11
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X2",
+  "avg_part": 7520.775555555555,
+  "avg_labour": 2754.7966666666666,
+  "claims": 9
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V1",
+  "avg_part": 7123.592352941177,
+  "avg_labour": 3429.215882352941,
+  "claims": 17
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V2",
+  "avg_part": 7733.372857142857,
+  "avg_labour": 4078.344285714286,
+  "claims": 14
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "avg_part": 8884.880000000001,
+  "avg_labour": 1565.29,
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "avg_part": 6759.9,
+  "avg_labour": 3222.06,
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "avg_part": 6959.355,
+  "avg_labour": 963.9475,
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "avg_part": 11226.984,
+  "avg_labour": 5878.492,
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "avg_part": 8036.74,
+  "avg_labour": 3483.875,
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X1",
+  "avg_part": 2989.0399999999995,
+  "avg_labour": 2595.8566666666666,
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X2",
+  "avg_part": 3395.26,
+  "avg_labour": 4407.35,
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "avg_part": 3736.346666666667,
+  "avg_labour": 3438.4900000000002,
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "avg_part": 6641.135,
+  "avg_labour": 4667.450000000001,
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "avg_part": 5915.7225,
+  "avg_labour": 4261.835,
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "avg_part": 2395.5,
+  "avg_labour": 2744.9900000000002,
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "avg_part": 6464.459999999999,
+  "avg_labour": 2209.5550000000003,
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "avg_part": 8696.738000000001,
+  "avg_labour": 4383.772,
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "avg_part": 3899.013333333333,
+  "avg_labour": 4762.97,
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X1",
+  "avg_part": 9060.73,
+  "avg_labour": 1731.2549999999999,
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X2",
+  "avg_part": 5981.243333333333,
+  "avg_labour": 4037.093333333333,
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "avg_part": 9411.023333333333,
+  "avg_labour": 3813.691666666667,
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "avg_part": 6603.251666666667,
+  "avg_labour": 4536.191666666667,
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "avg_part": 4771.58,
+  "avg_labour": 2644.358,
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "avg_part": 6535.844999999999,
+  "avg_labour": 5374.2775,
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "avg_part": 7733.091111111112,
+  "avg_labour": 4414.3966666666665,
+  "claims": 9
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "avg_part": 8713.028,
+  "avg_labour": 3209.616,
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "avg_part": 6935.87125,
+  "avg_labour": 5540.52,
+  "claims": 8
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X1",
+  "avg_part": 7393.94,
+  "avg_labour": 3595.588333333333,
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X2",
+  "avg_part": 9269.598,
+  "avg_labour": 1654.908,
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "avg_part": 6678.23625,
+  "avg_labour": 3137.38125,
+  "claims": 8
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "avg_part": 9227.573333333334,
+  "avg_labour": 3424.1283333333336,
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A1",
+  "avg_part": 8887.783571428572,
+  "avg_labour": 3524.8692857142855,
+  "claims": 14
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A2",
+  "avg_part": 8091.068333333333,
+  "avg_labour": 3611.414166666667,
+  "claims": 12
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "avg_part": 5344.042352941176,
+  "avg_labour": 2716.4182352941175,
+  "claims": 17
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "avg_part": 8179.624545454545,
+  "avg_labour": 3994.429090909091,
+  "claims": 11
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Ranger-R1",
+  "avg_part": 6676.48,
+  "avg_labour": 2708.325263157895,
+  "claims": 19
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X1",
+  "avg_part": 7378.495294117647,
+  "avg_labour": 4951.141176470588,
+  "claims": 17
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X2",
+  "avg_part": 8066.308666666667,
+  "avg_labour": 3705.1279999999997,
+  "claims": 15
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V1",
+  "avg_part": 8501.29,
+  "avg_labour": 3701.6223999999997,
+  "claims": 25
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V2",
+  "avg_part": 7952.283478260869,
+  "avg_labour": 4214.32,
+  "claims": 23
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "avg_part": 11825.356666666667,
+  "avg_labour": 2332.18,
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "avg_part": 8389.086666666666,
+  "avg_labour": 1465.64,
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "avg_part": 3504.24,
+  "avg_labour": 294.91,
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "avg_part": 12702.21,
+  "avg_labour": 619.69,
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "avg_part": 4094.132,
+  "avg_labour": 1765.218,
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X1",
+  "avg_part": 7785.05,
+  "avg_labour": 4446.342,
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X2",
+  "avg_part": 3657.23,
+  "avg_labour": 5006.8075,
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "avg_part": 10195.63875,
+  "avg_labour": 4086.7375,
+  "claims": 8
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "avg_part": 2967.36,
+  "avg_labour": 6857.4,
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "avg_part": 8659.763333333334,
+  "avg_labour": 4015.2400000000002,
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "avg_part": 8422.127499999999,
+  "avg_labour": 2921.4975,
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "avg_part": 5749.326,
+  "avg_labour": 4314.226,
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "avg_part": 10587.11,
+  "avg_labour": 3485.8099999999995,
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "avg_part": 5407.537142857143,
+  "avg_labour": 3410.0442857142857,
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X1",
+  "avg_part": 9378.6625,
+  "avg_labour": 4552.032499999999,
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X2",
+  "avg_part": 6283.46,
+  "avg_labour": 3449.943333333333,
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "avg_part": 7419.93125,
+  "avg_labour": 3225.61,
+  "claims": 8
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "avg_part": 8484.59,
+  "avg_labour": 2718.101111111111,
+  "claims": 9
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "avg_part": 7398.864,
+  "avg_labour": 3652.0379999999996,
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "avg_part": 7647.410000000001,
+  "avg_labour": 5450.812,
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "avg_part": 5732.152222222222,
+  "avg_labour": 2635.9166666666665,
+  "claims": 9
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "avg_part": 5820.87,
+  "avg_labour": 4895.965,
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "avg_part": 9789.957142857142,
+  "avg_labour": 2680.2542857142857,
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X1",
+  "avg_part": 6124.3150000000005,
+  "avg_labour": 5466.195,
+  "claims": 8
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X2",
+  "avg_part": 10939.41625,
+  "avg_labour": 3149.9825,
+  "claims": 8
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "avg_part": 7956.41,
+  "avg_labour": 3782.42,
+  "claims": 9
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "avg_part": 7967.219230769231,
+  "avg_labour": 5046.85,
+  "claims": 13
+ }
+]

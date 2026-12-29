@@ -1,0 +1,1274 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A1",
+  "cost": 665802.55
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A2",
+  "cost": 468533.55
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "cost": 652382.61
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "cost": 632488.11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Ranger-R1",
+  "cost": 683659.47
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X1",
+  "cost": 632523.53
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X2",
+  "cost": 593737.61
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V1",
+  "cost": 912311.78
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V2",
+  "cost": 743715.1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "cost": 147798.85
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "cost": 116696.03
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "cost": 93444.28
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "cost": 134692.13
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "cost": 111536.8
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X1",
+  "cost": 126218.02
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X2",
+  "cost": 100474.9
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "cost": 209045.88
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "cost": 88483.94
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "cost": 262493.19
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "cost": 118166.41
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "cost": 212394.13
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "cost": 273562.1
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "cost": 230925.83
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X1",
+  "cost": 206168.89
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X2",
+  "cost": 169407.21
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "cost": 265398.48
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "cost": 245742.66
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "cost": 255510.51
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "cost": 233671.11
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "cost": 346544.2
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "cost": 224233.88
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "cost": 341196.84
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X1",
+  "cost": 300136.62
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X2",
+  "cost": 323855.5
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "cost": 437867.42
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "cost": 409488.5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A1",
+  "cost": 283123.53
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A2",
+  "cost": 171687.53
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "cost": 250235.19
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "cost": 181758.35
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Ranger-R1",
+  "cost": 205763.6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X1",
+  "cost": 176825.93
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X2",
+  "cost": 223817.16
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V1",
+  "cost": 276898.12
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V2",
+  "cost": 185790.54
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "cost": 77460.68
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "cost": 52787.08
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "cost": 36924.75
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "cost": 25581.309999999998
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "cost": 41422.43
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Titan-X2",
+  "cost": 58016.14
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "cost": 57844.43
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "cost": 34516.88
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "cost": 89821.7
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "cost": 31692.3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "cost": 103907.56
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "cost": 82006.69
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "cost": 98356.4
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X1",
+  "cost": 78852.98000000001
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X2",
+  "cost": 75476.92
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "cost": 67497.72
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "cost": 30734.66
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "cost": 115841.15
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "cost": 87208.15
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "cost": 109402.87999999999
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "cost": 74170.35
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "cost": 65984.77
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X1",
+  "cost": 97972.95
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X2",
+  "cost": 90324.1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "cost": 151555.97
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "cost": 120539.0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A1",
+  "cost": 38499.58
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A2",
+  "cost": 21972.0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "cost": 49778.94
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "cost": 64078.1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Ranger-R1",
+  "cost": 59944.76
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X1",
+  "cost": 56578.96
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X2",
+  "cost": 44595.47
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V1",
+  "cost": 79434.09
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V2",
+  "cost": 44200.46
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "cost": 6630.87
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "cost": 6479.52
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "cost": 6381.219999999999
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "cost": 480.44
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Titan-X1",
+  "cost": 10454.66
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "cost": 8767.2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "cost": 7616.24
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "cost": 24513.629999999997
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "cost": 10345.25
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "cost": 14836.18
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "cost": 45413.45
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "cost": 16704.84
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X1",
+  "cost": 28806.36
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X2",
+  "cost": 18148.3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "cost": 19947.21
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "cost": 30611.899999999998
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "cost": 13985.95
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "cost": 4995.88
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "cost": 28463.24
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "cost": 12283.43
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "cost": 42759.479999999996
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X1",
+  "cost": 17317.940000000002
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X2",
+  "cost": 26447.17
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "cost": 50719.68
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "cost": 5972.32
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A1",
+  "cost": 71712.04
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A2",
+  "cost": 61400.31
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "cost": 56972.020000000004
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "cost": 42193.92
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Ranger-R1",
+  "cost": 90801.5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X1",
+  "cost": 85238.99
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X2",
+  "cost": 56273.28
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V1",
+  "cost": 71509.02
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V2",
+  "cost": 68528.18
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "cost": 6965.22
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "cost": 17731.94
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "cost": 6949.35
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "cost": 3880.32
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "cost": 17295.949999999997
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Titan-X1",
+  "cost": 37851.71
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "cost": 6650.7300000000005
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "cost": 13908.89
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "cost": 31397.61
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "cost": 15332.89
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "cost": 25984.600000000002
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "cost": 24447.73
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "cost": 28155.57
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X1",
+  "cost": 21202.8
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X2",
+  "cost": 16526.77
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "cost": 13440.93
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "cost": 16735.22
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "cost": 33349.21
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "cost": 28335.48
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "cost": 24038.07
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "cost": 13865.87
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "cost": 45349.98
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X1",
+  "cost": 26184.48
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X2",
+  "cost": 39746.51
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "cost": 51417.36
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "cost": 37884.07
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A1",
+  "cost": 98690.26000000001
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A2",
+  "cost": 73043.92
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "cost": 158368.63
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "cost": 210543.15
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Ranger-R1",
+  "cost": 148838.31
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X1",
+  "cost": 104275.83
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X2",
+  "cost": 92480.15
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V1",
+  "cost": 179397.74
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V2",
+  "cost": 165364.04
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "cost": 20900.34
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "cost": 9981.96
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "cost": 31693.21
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "cost": 85527.38
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "cost": 23041.23
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X1",
+  "cost": 16754.69
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X2",
+  "cost": 7802.610000000001
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "cost": 21524.510000000002
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "cost": 22617.170000000002
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "cost": 40710.229999999996
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "cost": 15421.470000000001
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "cost": 17348.03
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "cost": 65402.55
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "cost": 25985.949999999997
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X1",
+  "cost": 21583.97
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X2",
+  "cost": 30055.010000000002
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "cost": 79348.29000000001
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "cost": 66836.66
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "cost": 37079.69
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "cost": 47640.49
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "cost": 109327.39
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "cost": 59613.22
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "cost": 99811.13
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X1",
+  "cost": 65937.17
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X2",
+  "cost": 54622.53
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "cost": 78524.94
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "cost": 75910.20999999999
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A1",
+  "cost": 173777.13999999998
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A2",
+  "cost": 140429.79
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "cost": 137027.83000000002
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "cost": 133914.59
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Ranger-R1",
+  "cost": 178311.3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X1",
+  "cost": 209603.82
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X2",
+  "cost": 176571.55
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V1",
+  "cost": 305072.81
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V2",
+  "cost": 279831.88
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "cost": 42472.61
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "cost": 29564.18
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "cost": 11397.45
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "cost": 13321.9
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "cost": 29296.75
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X1",
+  "cost": 61156.96
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X2",
+  "cost": 34656.149999999994
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "cost": 114259.01000000001
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "cost": 9824.76
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "cost": 76050.01999999999
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "cost": 45374.5
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "cost": 50317.76
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "cost": 56291.68
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "cost": 61723.07
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X1",
+  "cost": 55722.78
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X2",
+  "cost": 29200.21
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "cost": 85164.33
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "cost": 100824.22
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "cost": 55254.51
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "cost": 65491.11
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "cost": 75312.62
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "cost": 64301.01
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "cost": 87291.48
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X1",
+  "cost": 92724.08
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X2",
+  "cost": 112715.19
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "cost": 105649.47
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "cost": 169182.9
+ }
+]

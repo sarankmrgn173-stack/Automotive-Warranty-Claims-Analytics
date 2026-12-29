@@ -1,0 +1,866 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "cost": 739342.02
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "cost": 1246201.97
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "cost": 999245.8099999999
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "cost": 1145989.5
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "cost": 908069.18
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "cost": 946305.83
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Brake",
+  "cost": 146336.41
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Clutch",
+  "cost": 158957.5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "EATS",
+  "cost": 224079.19
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Electrical",
+  "cost": 214324.21
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Engine",
+  "cost": 184280.0
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Steering",
+  "cost": 200413.52
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Brake",
+  "cost": 217382.77
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Clutch",
+  "cost": 435662.27
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "EATS",
+  "cost": 345478.19
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Electrical",
+  "cost": 323635.39999999997
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Engine",
+  "cost": 322131.43
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Steering",
+  "cost": 339968.84
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Brake",
+  "cost": 375622.84
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Clutch",
+  "cost": 651582.2000000001
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "EATS",
+  "cost": 429688.43
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Electrical",
+  "cost": 608029.89
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Engine",
+  "cost": 401657.75
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Steering",
+  "cost": 405923.47000000003
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "cost": 312163.42
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "cost": 440696.34
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "cost": 309052.06
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "cost": 349068.36
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "cost": 289366.85
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "cost": 255552.92
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Brake",
+  "cost": 95012.05
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Clutch",
+  "cost": 41489.79
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "EATS",
+  "cost": 78070.03
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Electrical",
+  "cost": 78235.37
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Engine",
+  "cost": 62297.04
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Steering",
+  "cost": 29449.42
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Brake",
+  "cost": 76025.48
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Clutch",
+  "cost": 192469.08
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "EATS",
+  "cost": 94131.26999999999
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Electrical",
+  "cost": 109810.17
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Engine",
+  "cost": 88485.95000000001
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Steering",
+  "cost": 97424.98
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Brake",
+  "cost": 141125.88999999998
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Clutch",
+  "cost": 206737.47
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "EATS",
+  "cost": 136850.76
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Electrical",
+  "cost": 161022.82
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Engine",
+  "cost": 138583.86
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Steering",
+  "cost": 128678.52
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "cost": 88804.67
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "cost": 64030.01
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "cost": 54037.619999999995
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "cost": 110969.48
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "cost": 89808.59
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "cost": 51431.99
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Brake",
+  "cost": 9479.05
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Clutch",
+  "cost": 9368.24
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "EATS",
+  "cost": 11494.23
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Electrical",
+  "cost": 3601.9900000000002
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Engine",
+  "cost": 8486.619999999999
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Steering",
+  "cost": 4380.02
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Brake",
+  "cost": 26775.61
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Clutch",
+  "cost": 35849.0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "EATS",
+  "cost": 28383.64
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Electrical",
+  "cost": 68873.67
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Engine",
+  "cost": 33083.93
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Steering",
+  "cost": 16361.27
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Brake",
+  "cost": 52550.01
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Clutch",
+  "cost": 18812.77
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "EATS",
+  "cost": 14159.75
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Electrical",
+  "cost": 38493.82
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Engine",
+  "cost": 48238.04
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Steering",
+  "cost": 30690.7
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "cost": 82561.67
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "cost": 98233.18
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "cost": 105813.36
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "cost": 114369.09
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "cost": 126215.9
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "cost": 77436.06
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Brake",
+  "cost": 11204.39
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Clutch",
+  "cost": 23822.559999999998
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "EATS",
+  "cost": 22708.06
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Electrical",
+  "cost": 15135.39
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Engine",
+  "cost": 22234.629999999997
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Steering",
+  "cost": 16129.08
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Brake",
+  "cost": 28904.19
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Clutch",
+  "cost": 23666.190000000002
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "EATS",
+  "cost": 28719.13
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Electrical",
+  "cost": 26542.88
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Engine",
+  "cost": 67724.89
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Steering",
+  "cost": 17666.84
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Brake",
+  "cost": 42453.09
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Clutch",
+  "cost": 50744.43
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "EATS",
+  "cost": 54386.17
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Electrical",
+  "cost": 72690.82
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Engine",
+  "cost": 36256.38
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Steering",
+  "cost": 43640.14
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "cost": 94919.94
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "cost": 285579.36
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "cost": 218473.7
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "cost": 222404.15
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "cost": 201022.56
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "cost": 208602.32
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Brake",
+  "cost": 14759.560000000001
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Clutch",
+  "cost": 39202.86
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "EATS",
+  "cost": 69229.06
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Electrical",
+  "cost": 47234.12
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Engine",
+  "cost": 28429.629999999997
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Steering",
+  "cost": 40987.869999999995
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Brake",
+  "cost": 36476.2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Clutch",
+  "cost": 72894.58
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "EATS",
+  "cost": 76146.29000000001
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Electrical",
+  "cost": 26511.24
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Engine",
+  "cost": 73281.54000000001
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Steering",
+  "cost": 77382.31
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Brake",
+  "cost": 43684.18
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Clutch",
+  "cost": 173481.92
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "EATS",
+  "cost": 73098.35
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Electrical",
+  "cost": 148658.79
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Engine",
+  "cost": 99311.39
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Steering",
+  "cost": 90232.14
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "cost": 160892.32
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "cost": 357663.08
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "cost": 311869.07
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "cost": 349178.42
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "cost": 201655.28
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "cost": 353282.54
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Brake",
+  "cost": 15881.36
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Clutch",
+  "cost": 45074.05
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "EATS",
+  "cost": 42577.81
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Electrical",
+  "cost": 70117.34
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Engine",
+  "cost": 62832.08
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Steering",
+  "cost": 109467.13
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Brake",
+  "cost": 49201.28999999999
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Clutch",
+  "cost": 110783.42
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "EATS",
+  "cost": 118097.86
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Electrical",
+  "cost": 91897.44
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Engine",
+  "cost": 59555.119999999995
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Steering",
+  "cost": 131133.44
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Brake",
+  "cost": 95809.67
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Clutch",
+  "cost": 201805.61000000002
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "EATS",
+  "cost": 151193.4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Electrical",
+  "cost": 187163.64
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Engine",
+  "cost": 79268.08
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Steering",
+  "cost": 112681.97
+ }
+]

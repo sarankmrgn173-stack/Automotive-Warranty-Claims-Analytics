@@ -1,0 +1,1010 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "repeat_rate": 0.07446808510638298,
+  "repeats": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "repeat_rate": 0.14084507042253522,
+  "repeats": 20
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "repeat_rate": 0.11206896551724138,
+  "repeats": 13
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "repeat_rate": 0.2074074074074074,
+  "repeats": 28
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "repeat_rate": 0.1440677966101695,
+  "repeats": 17
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "repeat_rate": 0.10526315789473684,
+  "repeats": 12
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Clutch",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "EATS",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Electrical",
+  "repeat_rate": 0.041666666666666664,
+  "repeats": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Engine",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Steering",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Brake",
+  "repeat_rate": 0.10344827586206896,
+  "repeats": 3
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Clutch",
+  "repeat_rate": 0.05660377358490566,
+  "repeats": 3
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "EATS",
+  "repeat_rate": 0.15,
+  "repeats": 6
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Electrical",
+  "repeat_rate": 0.19047619047619047,
+  "repeats": 8
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Engine",
+  "repeat_rate": 0.13636363636363635,
+  "repeats": 6
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Steering",
+  "repeat_rate": 0.10256410256410256,
+  "repeats": 4
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Brake",
+  "repeat_rate": 0.08163265306122448,
+  "repeats": 4
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Clutch",
+  "repeat_rate": 0.25757575757575757,
+  "repeats": 17
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "EATS",
+  "repeat_rate": 0.1346153846153846,
+  "repeats": 7
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Electrical",
+  "repeat_rate": 0.2753623188405797,
+  "repeats": 19
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Engine",
+  "repeat_rate": 0.2037037037037037,
+  "repeats": 11
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Steering",
+  "repeat_rate": 0.1568627450980392,
+  "repeats": 8
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "repeat_rate": 0.1724137931034483,
+  "repeats": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "repeat_rate": 0.15384615384615385,
+  "repeats": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "repeat_rate": 0.1,
+  "repeats": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "repeat_rate": 0.3103448275862069,
+  "repeats": 9
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "repeat_rate": 0.12,
+  "repeats": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "repeat_rate": 0.07142857142857142,
+  "repeats": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Clutch",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "EATS",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Electrical",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Engine",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Steering",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Brake",
+  "repeat_rate": 0.25,
+  "repeats": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Clutch",
+  "repeat_rate": 0.058823529411764705,
+  "repeats": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "EATS",
+  "repeat_rate": 0.1,
+  "repeats": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Electrical",
+  "repeat_rate": 0.2,
+  "repeats": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Engine",
+  "repeat_rate": 0.14285714285714285,
+  "repeats": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Steering",
+  "repeat_rate": 0.09090909090909091,
+  "repeats": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Brake",
+  "repeat_rate": 0.23076923076923078,
+  "repeats": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Clutch",
+  "repeat_rate": 0.29411764705882354,
+  "repeats": 5
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "EATS",
+  "repeat_rate": 0.14285714285714285,
+  "repeats": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Electrical",
+  "repeat_rate": 0.5,
+  "repeats": 7
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Engine",
+  "repeat_rate": 0.16666666666666666,
+  "repeats": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Steering",
+  "repeat_rate": 0.07692307692307693,
+  "repeats": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "repeat_rate": 0.045454545454545456,
+  "repeats": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "repeat_rate": 0.14285714285714285,
+  "repeats": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "repeat_rate": 0.21428571428571427,
+  "repeats": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "repeat_rate": 0.2916666666666667,
+  "repeats": 7
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "repeat_rate": 0.16,
+  "repeats": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "repeat_rate": 0.14285714285714285,
+  "repeats": 2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Clutch",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "EATS",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Electrical",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Engine",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Steering",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Brake",
+  "repeat_rate": 0.125,
+  "repeats": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Clutch",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "EATS",
+  "repeat_rate": 0.2857142857142857,
+  "repeats": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Electrical",
+  "repeat_rate": 0.2857142857142857,
+  "repeats": 4
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Engine",
+  "repeat_rate": 0.14285714285714285,
+  "repeats": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Steering",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Clutch",
+  "repeat_rate": 0.375,
+  "repeats": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "EATS",
+  "repeat_rate": 0.25,
+  "repeats": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Electrical",
+  "repeat_rate": 0.42857142857142855,
+  "repeats": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Engine",
+  "repeat_rate": 0.2,
+  "repeats": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Steering",
+  "repeat_rate": 0.25,
+  "repeats": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "repeat_rate": 0.05263157894736842,
+  "repeats": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "repeat_rate": 0.14285714285714285,
+  "repeats": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "repeat_rate": 0.2,
+  "repeats": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "repeat_rate": 0.14285714285714285,
+  "repeats": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "repeat_rate": 0.0967741935483871,
+  "repeats": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "repeat_rate": 0.09090909090909091,
+  "repeats": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Clutch",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "EATS",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Electrical",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Engine",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Steering",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Clutch",
+  "repeat_rate": 0.1111111111111111,
+  "repeats": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "EATS",
+  "repeat_rate": 0.5,
+  "repeats": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Electrical",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Engine",
+  "repeat_rate": 0.11764705882352941,
+  "repeats": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Steering",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Brake",
+  "repeat_rate": 0.1,
+  "repeats": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Clutch",
+  "repeat_rate": 0.21428571428571427,
+  "repeats": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "EATS",
+  "repeat_rate": 0.13333333333333333,
+  "repeats": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Electrical",
+  "repeat_rate": 0.2222222222222222,
+  "repeats": 4
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Engine",
+  "repeat_rate": 0.1111111111111111,
+  "repeats": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Steering",
+  "repeat_rate": 0.16666666666666666,
+  "repeats": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "repeat_rate": 0.08333333333333333,
+  "repeats": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "repeat_rate": 0.05263157894736842,
+  "repeats": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "repeat_rate": 0.09523809523809523,
+  "repeats": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "repeat_rate": 0.3181818181818182,
+  "repeats": 7
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "repeat_rate": 0.15789473684210525,
+  "repeats": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Clutch",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "EATS",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Electrical",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Engine",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Steering",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Clutch",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "EATS",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Electrical",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Engine",
+  "repeat_rate": 0.2222222222222222,
+  "repeats": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Steering",
+  "repeat_rate": 0.14285714285714285,
+  "repeats": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Clutch",
+  "repeat_rate": 0.15384615384615385,
+  "repeats": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "EATS",
+  "repeat_rate": 0.16666666666666666,
+  "repeats": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Electrical",
+  "repeat_rate": 0.15384615384615385,
+  "repeats": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Engine",
+  "repeat_rate": 0.45454545454545453,
+  "repeats": 5
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Steering",
+  "repeat_rate": 0.2222222222222222,
+  "repeats": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "repeat_rate": 0.16666666666666666,
+  "repeats": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "repeat_rate": 0.03571428571428571,
+  "repeats": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "repeat_rate": 0.18181818181818182,
+  "repeats": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "repeat_rate": 0.0967741935483871,
+  "repeats": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Clutch",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "EATS",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Electrical",
+  "repeat_rate": 0.14285714285714285,
+  "repeats": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Engine",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Steering",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Clutch",
+  "repeat_rate": 0.1,
+  "repeats": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "EATS",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Electrical",
+  "repeat_rate": 0.2222222222222222,
+  "repeats": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Engine",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Steering",
+  "repeat_rate": 0.16666666666666666,
+  "repeats": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Brake",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Clutch",
+  "repeat_rate": 0.2857142857142857,
+  "repeats": 4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "EATS",
+  "repeat_rate": 0.07692307692307693,
+  "repeats": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Electrical",
+  "repeat_rate": 0.17647058823529413,
+  "repeats": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Engine",
+  "repeat_rate": 0.0,
+  "repeats": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Steering",
+  "repeat_rate": 0.1111111111111111,
+  "repeats": 1
+ }
+]

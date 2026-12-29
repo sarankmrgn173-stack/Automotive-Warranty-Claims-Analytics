@@ -1,0 +1,1274 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A1",
+  "repeat": 0.6666666666666666
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A2",
+  "repeat": 0.5333333333333333
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "repeat": 0.6578947368421053
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "repeat": 0.6764705882352942
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Ranger-R1",
+  "repeat": 0.6756756756756757
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X1",
+  "repeat": 0.7272727272727273
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X2",
+  "repeat": 0.6774193548387096
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V1",
+  "repeat": 0.6170212765957447
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V2",
+  "repeat": 0.65
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "repeat": 0.08333333333333333
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "repeat": 0.08333333333333333
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "repeat": 0.16666666666666666
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "repeat": 0.1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "repeat": 0.14285714285714285
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X1",
+  "repeat": 0.1875
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X2",
+  "repeat": 0.1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "repeat": 0.10526315789473684
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "repeat": 0.09090909090909091
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "repeat": 0.4
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "repeat": 0.13333333333333333
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "repeat": 0.21739130434782608
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "repeat": 0.43478260869565216
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "repeat": 0.2727272727272727
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X1",
+  "repeat": 0.2777777777777778
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X2",
+  "repeat": 0.16666666666666666
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "repeat": 0.3333333333333333
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "repeat": 0.30434782608695654
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "repeat": 0.42857142857142855
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "repeat": 0.2777777777777778
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "repeat": 0.41379310344827586
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "repeat": 0.2631578947368421
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "repeat": 0.36666666666666664
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X1",
+  "repeat": 0.3333333333333333
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X2",
+  "repeat": 0.4
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "repeat": 0.3888888888888889
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "repeat": 0.5416666666666666
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A1",
+  "repeat": 0.2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A2",
+  "repeat": 0.23076923076923078
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "repeat": 0.23529411764705882
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "repeat": 0.07142857142857142
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Ranger-R1",
+  "repeat": 0.15789473684210525
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X1",
+  "repeat": 0.15384615384615385
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X2",
+  "repeat": 0.1111111111111111
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V1",
+  "repeat": 0.23809523809523808
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V2",
+  "repeat": 0.125
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Titan-X2",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "repeat": 0.14285714285714285
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "repeat": 0.125
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "repeat": 0.125
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X2",
+  "repeat": 0.14285714285714285
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "repeat": 0.16666666666666666
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "repeat": 0.3333333333333333
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "repeat": 0.1111111111111111
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "repeat": 0.16666666666666666
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "repeat": 0.1111111111111111
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "repeat": 0.25
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X2",
+  "repeat": 0.16666666666666666
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "repeat": 0.07142857142857142
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A1",
+  "repeat": 0.25
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A2",
+  "repeat": 0.5
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "repeat": 0.09090909090909091
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "repeat": 0.13333333333333333
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Ranger-R1",
+  "repeat": 0.07142857142857142
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X1",
+  "repeat": 0.2727272727272727
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X2",
+  "repeat": 0.2222222222222222
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V1",
+  "repeat": 0.26666666666666666
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V2",
+  "repeat": 0.07142857142857142
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "repeat": 0.2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "repeat": 0.3333333333333333
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X2",
+  "repeat": 0.5
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "repeat": 0.3333333333333333
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "repeat": 0.14285714285714285
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X2",
+  "repeat": 0.14285714285714285
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "repeat": 0.18181818181818182
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A1",
+  "repeat": 0.3076923076923077
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A2",
+  "repeat": 0.2222222222222222
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "repeat": 0.13333333333333333
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "repeat": 0.18181818181818182
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Ranger-R1",
+  "repeat": 0.5714285714285714
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X1",
+  "repeat": 0.1875
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X2",
+  "repeat": 0.16666666666666666
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V1",
+  "repeat": 0.16666666666666666
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V2",
+  "repeat": 0.25
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Titan-X1",
+  "repeat": 0.14285714285714285
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "repeat": 0.2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X2",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "repeat": 0.16666666666666666
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "repeat": 0.3333333333333333
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X2",
+  "repeat": 0.1111111111111111
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "repeat": 0.07692307692307693
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "repeat": 0.125
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A1",
+  "repeat": 0.1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A2",
+  "repeat": 0.14285714285714285
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "repeat": 0.15384615384615385
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "repeat": 0.07142857142857142
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X2",
+  "repeat": 0.5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V1",
+  "repeat": 0.14285714285714285
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V2",
+  "repeat": 0.07692307692307693
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X2",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "repeat": 0.25
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X2",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "repeat": 0.2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "repeat": 0.25
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "repeat": 0.3333333333333333
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "repeat": 0.125
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X2",
+  "repeat": 0.25
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "repeat": 0.0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "repeat": 0.2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A1",
+  "repeat": 0.07692307692307693
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A2",
+  "repeat": 0.2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "repeat": 0.13333333333333333
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Ranger-R1",
+  "repeat": 0.2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X1",
+  "repeat": 0.21428571428571427
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X2",
+  "repeat": 0.2727272727272727
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V1",
+  "repeat": 0.13636363636363635
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V2",
+  "repeat": 0.3125
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "repeat": 0.125
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "repeat": 0.16666666666666666
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X2",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "repeat": 0.0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "repeat": 0.18181818181818182
+ }
+]
