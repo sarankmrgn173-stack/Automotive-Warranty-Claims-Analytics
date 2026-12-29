@@ -1,0 +1,866 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Brake",
+  "claims": 94
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Clutch",
+  "claims": 142
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "EATS",
+  "claims": 116
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Electrical",
+  "claims": 135
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Engine",
+  "claims": 118
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "vertical": "Steering",
+  "claims": 114
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Brake",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Clutch",
+  "claims": 23
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "EATS",
+  "claims": 24
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Electrical",
+  "claims": 24
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Engine",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "vertical": "Steering",
+  "claims": 24
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Brake",
+  "claims": 29
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Clutch",
+  "claims": 53
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "EATS",
+  "claims": 40
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Electrical",
+  "claims": 42
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Engine",
+  "claims": 44
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "vertical": "Steering",
+  "claims": 39
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Brake",
+  "claims": 49
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Clutch",
+  "claims": 66
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "EATS",
+  "claims": 52
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Electrical",
+  "claims": 69
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Engine",
+  "claims": 54
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "vertical": "Steering",
+  "claims": 51
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Brake",
+  "claims": 29
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Clutch",
+  "claims": 39
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "EATS",
+  "claims": 30
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Electrical",
+  "claims": 29
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Engine",
+  "claims": 25
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "vertical": "Steering",
+  "claims": 28
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Brake",
+  "claims": 8
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "EATS",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Engine",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Brake",
+  "claims": 8
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Clutch",
+  "claims": 17
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "EATS",
+  "claims": 10
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Electrical",
+  "claims": 10
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Engine",
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "vertical": "Steering",
+  "claims": 11
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Brake",
+  "claims": 13
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Clutch",
+  "claims": 17
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "EATS",
+  "claims": 14
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Electrical",
+  "claims": 14
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Engine",
+  "claims": 12
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "vertical": "Steering",
+  "claims": 13
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Brake",
+  "claims": 22
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Clutch",
+  "claims": 21
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "EATS",
+  "claims": 14
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Electrical",
+  "claims": 24
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Engine",
+  "claims": 25
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "vertical": "Steering",
+  "claims": 14
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Brake",
+  "claims": 8
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Clutch",
+  "claims": 11
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "EATS",
+  "claims": 7
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Electrical",
+  "claims": 14
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Engine",
+  "claims": 7
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Brake",
+  "claims": 12
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Clutch",
+  "claims": 8
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Electrical",
+  "claims": 7
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Engine",
+  "claims": 15
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "vertical": "Steering",
+  "claims": 8
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Brake",
+  "claims": 19
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Clutch",
+  "claims": 28
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "EATS",
+  "claims": 25
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Electrical",
+  "claims": 28
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Engine",
+  "claims": 31
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "vertical": "Steering",
+  "claims": 22
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Engine",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Brake",
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Clutch",
+  "claims": 9
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "EATS",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Engine",
+  "claims": 17
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "vertical": "Steering",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Brake",
+  "claims": 10
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Clutch",
+  "claims": 14
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "EATS",
+  "claims": 15
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Electrical",
+  "claims": 18
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Engine",
+  "claims": 9
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "vertical": "Steering",
+  "claims": 12
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Brake",
+  "claims": 8
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Clutch",
+  "claims": 24
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "EATS",
+  "claims": 19
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Electrical",
+  "claims": 21
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Engine",
+  "claims": 22
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "vertical": "Steering",
+  "claims": 19
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "EATS",
+  "claims": 7
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Clutch",
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "EATS",
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Engine",
+  "claims": 9
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "vertical": "Steering",
+  "claims": 7
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Brake",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Clutch",
+  "claims": 13
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "EATS",
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Electrical",
+  "claims": 13
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Engine",
+  "claims": 11
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "vertical": "Steering",
+  "claims": 9
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Brake",
+  "claims": 16
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Clutch",
+  "claims": 30
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "EATS",
+  "claims": 28
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Electrical",
+  "claims": 33
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Engine",
+  "claims": 15
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "vertical": "Steering",
+  "claims": 31
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Clutch",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Electrical",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "vertical": "Steering",
+  "claims": 10
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Brake",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Clutch",
+  "claims": 10
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "EATS",
+  "claims": 11
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Electrical",
+  "claims": 9
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "vertical": "Steering",
+  "claims": 12
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Brake",
+  "claims": 10
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Clutch",
+  "claims": 14
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "EATS",
+  "claims": 13
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Electrical",
+  "claims": 17
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Engine",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "vertical": "Steering",
+  "claims": 9
+ }
+]

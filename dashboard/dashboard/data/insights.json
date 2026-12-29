@@ -1,0 +1,47 @@
+[
+ {
+  "theme": "Volume",
+  "finding": "Claims rose from 131 in 2023 to 341 in 2025 (+38% in the last year).",
+  "action": "Size the 2026 warranty reserve on the 2025 run-rate and investigate what drove the 2024 step-up."
+ },
+ {
+  "theme": "Cost",
+  "finding": "West and South carry 50% of warranty cost on 37% of claims; avg cost per claim is 11,337 in West vs 3,826 in East.",
+  "action": "Audit high-value claims and parts pricing in West and South first."
+ },
+ {
+  "theme": "Components",
+  "finding": "Clutch is the most-claimed system (142 claims, 1,246,202 cost); the single hottest cell is Voyager-V2 \u00d7 Clutch with 27 claims.",
+  "action": "Open a supplier quality review for clutch assemblies on Voyager-V2."
+ },
+ {
+  "theme": "Repeat failures",
+  "finding": "21% of Electrical claims hit a vehicle already repaired for Electrical, the highest repeat-failure rate of any system.",
+  "action": "Add a first-time-fix check and diagnostic training for electrical repairs."
+ },
+ {
+  "theme": "Repeat vehicles",
+  "finding": "65% of vehicles with a claim came back with another; Titan-X1 is highest at 73%.",
+  "action": "Track repeat-claim vehicles as a KPI and prioritise Titan-X1 for root-cause analysis."
+ },
+ {
+  "theme": "Seasonality",
+  "finding": "Oct and Sep run 27% and 21% above an average month.",
+  "action": "Pre-position parts stock and technician capacity ahead of the Sep\u2013Oct peak."
+ },
+ {
+  "theme": "Claim mix",
+  "finding": "39% of claims carry no part cost (labour only).",
+  "action": "Sample labour-only claims to confirm they are valid warranty repairs."
+ },
+ {
+  "theme": "Dealers",
+  "finding": "10 of 83 dealers with 3+ claims average more than 1.5\u00d7 the network cost per claim.",
+  "action": "Run a dealer claim audit on the outliers before renewing reimbursement terms."
+ },
+ {
+  "theme": "Data quality",
+  "finding": "149 claims (21%) list a manufacturing year later than the failure date.",
+  "action": "Add a validation rule at claim entry; this is a sample dataset for portfolio/learning, not actual business data."
+ }
+]

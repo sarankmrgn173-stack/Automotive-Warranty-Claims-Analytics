@@ -1,0 +1,2122 @@
+[
+ {
+  "model": "Atlas-A1",
+  "region": "All",
+  "year": "All",
+  "revenue_m": 83.07894736842107,
+  "cost_k": 665.80255,
+  "units": 2026,
+  "cost_pct": 0.00801409467849224,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "All",
+  "year": "All",
+  "revenue_m": 45.6,
+  "cost_k": 468.53355,
+  "units": 1200,
+  "cost_pct": 0.010274858552631579,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "All",
+  "year": "All",
+  "revenue_m": 73.81818181818181,
+  "cost_k": 652.38261,
+  "units": 2545,
+  "cost_pct": 0.008837695455665024,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "All",
+  "year": "All",
+  "revenue_m": 39.276595744680854,
+  "cost_k": 632.48811,
+  "units": 1511,
+  "cost_pct": 0.01610343508667389,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "All",
+  "year": "All",
+  "revenue_m": 120.9,
+  "cost_k": 683.6594699999999,
+  "units": 2325,
+  "cost_pct": 0.005654751612903226,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "All",
+  "year": "All",
+  "revenue_m": 233.0666666666667,
+  "cost_k": 632.52353,
+  "units": 2533,
+  "cost_pct": 0.00271391674771167,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "All",
+  "year": "All",
+  "revenue_m": 169.99999999999997,
+  "cost_k": 593.73761,
+  "units": 2000,
+  "cost_pct": 0.0034925741764705886,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "All",
+  "year": "All",
+  "revenue_m": 166.09523809523807,
+  "cost_k": 912.31178,
+  "units": 2595,
+  "cost_pct": 0.005492702803899084,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "All",
+  "year": "All",
+  "revenue_m": 98.6,
+  "cost_k": 743.7151,
+  "units": 1700,
+  "cost_pct": 0.007542749492900608,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "All",
+  "year": "2023",
+  "revenue_m": 14.026315789473687,
+  "cost_k": 147.79885000000002,
+  "units": 342,
+  "cost_pct": 0.010537253846153845,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "All",
+  "year": "2023",
+  "revenue_m": 10.977777777777776,
+  "cost_k": 116.69603,
+  "units": 289,
+  "cost_pct": 0.010630205161943322,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "All",
+  "year": "2023",
+  "revenue_m": 12.303030303030303,
+  "cost_k": 93.44427999999999,
+  "units": 424,
+  "cost_pct": 0.007595224729064039,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "All",
+  "year": "2023",
+  "revenue_m": 6.638297872340426,
+  "cost_k": 134.69213,
+  "units": 255,
+  "cost_pct": 0.02029016060897436,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "All",
+  "year": "2023",
+  "revenue_m": 20.8,
+  "cost_k": 111.5368,
+  "units": 400,
+  "cost_pct": 0.005362346153846154,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "All",
+  "year": "2023",
+  "revenue_m": 58.26666666666667,
+  "cost_k": 126.21802000000001,
+  "units": 633,
+  "cost_pct": 0.0021662131578947365,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "All",
+  "year": "2023",
+  "revenue_m": 26.714285714285708,
+  "cost_k": 100.47489999999999,
+  "units": 314,
+  "cost_pct": 0.0037610925133689846,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "All",
+  "year": "2023",
+  "revenue_m": 31.999999999999996,
+  "cost_k": 209.04588,
+  "units": 500,
+  "cost_pct": 0.0065326837500000005,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "All",
+  "year": "2023",
+  "revenue_m": 13.92,
+  "cost_k": 88.48394,
+  "units": 240,
+  "cost_pct": 0.006356604885057472,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "All",
+  "year": "2024",
+  "revenue_m": 33.44736842105264,
+  "cost_k": 262.49319,
+  "units": 816,
+  "cost_pct": 0.00784794745869394,
+  "claims_per_100": 3.7999999999999994
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "All",
+  "year": "2024",
+  "revenue_m": 15.199999999999998,
+  "cost_k": 118.16641,
+  "units": 400,
+  "cost_pct": 0.0077741059210526325,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "All",
+  "year": "2024",
+  "revenue_m": 24.606060606060606,
+  "cost_k": 212.39413000000002,
+  "units": 848,
+  "cost_pct": 0.008631781145320197,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "All",
+  "year": "2024",
+  "revenue_m": 18.80851063829787,
+  "cost_k": 273.5621,
+  "units": 723,
+  "cost_pct": 0.01454459128959276,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "All",
+  "year": "2024",
+  "revenue_m": 40.3,
+  "cost_k": 230.92583,
+  "units": 775,
+  "cost_pct": 0.0057301694789081885,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "All",
+  "year": "2024",
+  "revenue_m": 73.6,
+  "cost_k": 206.16889,
+  "units": 800,
+  "cost_pct": 0.0028012077445652176,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "All",
+  "year": "2024",
+  "revenue_m": 50.99999999999999,
+  "cost_k": 169.40721,
+  "units": 600,
+  "cost_pct": 0.0033217100000000003,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "All",
+  "year": "2024",
+  "revenue_m": 44.19047619047619,
+  "cost_k": 265.39848,
+  "units": 690,
+  "cost_pct": 0.006005784568965517,
+  "claims_per_100": 4.200000000000001
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "All",
+  "year": "2024",
+  "revenue_m": 35.96,
+  "cost_k": 245.74266,
+  "units": 620,
+  "cost_pct": 0.00683377808676307,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "All",
+  "year": "2025",
+  "revenue_m": 35.60526315789475,
+  "cost_k": 255.51051,
+  "units": 868,
+  "cost_pct": 0.007176200576496672,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "All",
+  "year": "2025",
+  "revenue_m": 19.42222222222222,
+  "cost_k": 233.67111,
+  "units": 511,
+  "cost_pct": 0.012031121224256293,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "All",
+  "year": "2025",
+  "revenue_m": 36.90909090909091,
+  "cost_k": 346.5442,
+  "units": 1273,
+  "cost_pct": 0.009389128571428573,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "All",
+  "year": "2025",
+  "revenue_m": 13.829787234042554,
+  "cost_k": 224.23388,
+  "units": 532,
+  "cost_pct": 0.016213834400000002,
+  "claims_per_100": 4.700000000000001
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "All",
+  "year": "2025",
+  "revenue_m": 59.8,
+  "cost_k": 341.19684,
+  "units": 1150,
+  "cost_pct": 0.0057056327759197325,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "All",
+  "year": "2025",
+  "revenue_m": 101.20000000000002,
+  "cost_k": 300.13662,
+  "units": 1100,
+  "cost_pct": 0.0029657768774703553,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "All",
+  "year": "2025",
+  "revenue_m": 92.28571428571426,
+  "cost_k": 323.8555,
+  "units": 1086,
+  "cost_pct": 0.00350927012383901,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "All",
+  "year": "2025",
+  "revenue_m": 89.9047619047619,
+  "cost_k": 437.86742,
+  "units": 1405,
+  "cost_pct": 0.004870347362288136,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "All",
+  "year": "2025",
+  "revenue_m": 48.72,
+  "cost_k": 409.4885,
+  "units": 840,
+  "cost_pct": 0.008404936371100164,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "Central",
+  "year": "All",
+  "revenue_m": 26.973684210526322,
+  "cost_k": 283.12353,
+  "units": 658,
+  "cost_pct": 0.010496286965853658,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "Central",
+  "year": "All",
+  "revenue_m": 13.51111111111111,
+  "cost_k": 171.68753,
+  "units": 356,
+  "cost_pct": 0.012707136266447368,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "Central",
+  "year": "All",
+  "revenue_m": 19.333333333333332,
+  "cost_k": 250.23519,
+  "units": 667,
+  "cost_pct": 0.012943199482758622,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "Central",
+  "year": "All",
+  "revenue_m": 8.297872340425531,
+  "cost_k": 181.75835,
+  "units": 319,
+  "cost_pct": 0.021904211410256412,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "Central",
+  "year": "All",
+  "revenue_m": 28.6,
+  "cost_k": 205.7636,
+  "units": 550,
+  "cost_pct": 0.0071945314685314685,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "Central",
+  "year": "All",
+  "revenue_m": 46.00000000000001,
+  "cost_k": 176.82593,
+  "units": 500,
+  "cost_pct": 0.0038440419565217384,
+  "claims_per_100": 2.9999999999999996
+ },
+ {
+  "model": "Titan-X2",
+  "region": "Central",
+  "year": "All",
+  "revenue_m": 50.99999999999999,
+  "cost_k": 223.81716,
+  "units": 600,
+  "cost_pct": 0.004388571764705883,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "Central",
+  "year": "All",
+  "revenue_m": 39.61904761904761,
+  "cost_k": 276.89812,
+  "units": 619,
+  "cost_pct": 0.006989015048076924,
+  "claims_per_100": 4.200000000000001
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "Central",
+  "year": "All",
+  "revenue_m": 20.88,
+  "cost_k": 185.79054000000002,
+  "units": 360,
+  "cost_pct": 0.008898014367816093,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "Central",
+  "year": "2023",
+  "revenue_m": 7.55263157894737,
+  "cost_k": 77.46068,
+  "units": 184,
+  "cost_pct": 0.010256117909407662,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "Central",
+  "year": "2023",
+  "revenue_m": 4.222222222222222,
+  "cost_k": 52.78708,
+  "units": 111,
+  "cost_pct": 0.012502203157894737,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "Central",
+  "year": "2023",
+  "revenue_m": 2.6363636363636362,
+  "cost_k": 36.92475,
+  "units": 91,
+  "cost_pct": 0.014005939655172415,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "Central",
+  "year": "2023",
+  "revenue_m": 1.1063829787234043,
+  "cost_k": 25.58131,
+  "units": 43,
+  "cost_pct": 0.023121568653846153,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "Central",
+  "year": "2023",
+  "revenue_m": 3.9,
+  "cost_k": 41.42243,
+  "units": 75,
+  "cost_pct": 0.010621135897435897,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "Central",
+  "year": "2023",
+  "revenue_m": 14.57142857142857,
+  "cost_k": 58.01614,
+  "units": 171,
+  "cost_pct": 0.003981499803921569,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "Central",
+  "year": "2023",
+  "revenue_m": 6.095238095238094,
+  "cost_k": 57.84443,
+  "units": 95,
+  "cost_pct": 0.009490101796875,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "Central",
+  "year": "2023",
+  "revenue_m": 4.64,
+  "cost_k": 34.51688,
+  "units": 80,
+  "cost_pct": 0.007438982758620689,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "Central",
+  "year": "2024",
+  "revenue_m": 8.631578947368423,
+  "cost_k": 89.82169999999999,
+  "units": 211,
+  "cost_pct": 0.010406172560975608,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "Central",
+  "year": "2024",
+  "revenue_m": 3.3777777777777773,
+  "cost_k": 31.6923,
+  "units": 89,
+  "cost_pct": 0.009382588815789475,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "Central",
+  "year": "2024",
+  "revenue_m": 7.909090909090909,
+  "cost_k": 103.90756,
+  "units": 273,
+  "cost_pct": 0.013137737471264368,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "Central",
+  "year": "2024",
+  "revenue_m": 4.425531914893617,
+  "cost_k": 82.00669,
+  "units": 170,
+  "cost_pct": 0.01853035783653846,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "Central",
+  "year": "2024",
+  "revenue_m": 11.7,
+  "cost_k": 98.3564,
+  "units": 225,
+  "cost_pct": 0.008406529914529915,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "Central",
+  "year": "2024",
+  "revenue_m": 18.4,
+  "cost_k": 78.85298000000002,
+  "units": 200,
+  "cost_pct": 0.004285488043478261,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "Central",
+  "year": "2024",
+  "revenue_m": 19.428571428571427,
+  "cost_k": 75.47691999999999,
+  "units": 229,
+  "cost_pct": 0.003884841470588236,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "Central",
+  "year": "2024",
+  "revenue_m": 10.666666666666664,
+  "cost_k": 67.49772,
+  "units": 167,
+  "cost_pct": 0.006327911250000002,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "Central",
+  "year": "2024",
+  "revenue_m": 4.64,
+  "cost_k": 30.734659999999998,
+  "units": 80,
+  "cost_pct": 0.006623849137931035,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "Central",
+  "year": "2025",
+  "revenue_m": 10.789473684210527,
+  "cost_k": 115.84115,
+  "units": 263,
+  "cost_pct": 0.010736496829268291,
+  "claims_per_100": 3.7999999999999994
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "Central",
+  "year": "2025",
+  "revenue_m": 5.911111111111111,
+  "cost_k": 87.20814999999999,
+  "units": 156,
+  "cost_pct": 0.014753258458646615,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "Central",
+  "year": "2025",
+  "revenue_m": 8.787878787878787,
+  "cost_k": 109.40288,
+  "units": 303,
+  "cost_pct": 0.01244929324137931,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "Central",
+  "year": "2025",
+  "revenue_m": 2.7659574468085104,
+  "cost_k": 74.17035,
+  "units": 106,
+  "cost_pct": 0.026815434230769236,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "Central",
+  "year": "2025",
+  "revenue_m": 13.0,
+  "cost_k": 65.98477,
+  "units": 250,
+  "cost_pct": 0.005075751538461539,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "Central",
+  "year": "2025",
+  "revenue_m": 27.600000000000005,
+  "cost_k": 97.97295,
+  "units": 300,
+  "cost_pct": 0.0035497445652173908,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "Central",
+  "year": "2025",
+  "revenue_m": 16.999999999999996,
+  "cost_k": 90.3241,
+  "units": 200,
+  "cost_pct": 0.005313182352941178,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "Central",
+  "year": "2025",
+  "revenue_m": 22.857142857142854,
+  "cost_k": 151.55597,
+  "units": 357,
+  "cost_pct": 0.006630573687500001,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "Central",
+  "year": "2025",
+  "revenue_m": 11.6,
+  "cost_k": 120.539,
+  "units": 200,
+  "cost_pct": 0.010391293103448275,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "East",
+  "year": "All",
+  "revenue_m": 10.789473684210527,
+  "cost_k": 38.49958,
+  "units": 263,
+  "cost_pct": 0.003568253756097561,
+  "claims_per_100": 3.7999999999999994
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "East",
+  "year": "All",
+  "revenue_m": 5.066666666666666,
+  "cost_k": 21.972,
+  "units": 133,
+  "cost_pct": 0.004336578947368421,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "East",
+  "year": "All",
+  "revenue_m": 10.545454545454545,
+  "cost_k": 49.778940000000006,
+  "units": 364,
+  "cost_pct": 0.004720416724137932,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "East",
+  "year": "All",
+  "revenue_m": 9.404255319148936,
+  "cost_k": 64.07809999999999,
+  "units": 362,
+  "cost_pct": 0.006813734615384616,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "East",
+  "year": "All",
+  "revenue_m": 19.5,
+  "cost_k": 59.94476,
+  "units": 375,
+  "cost_pct": 0.0030740902564102566,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "East",
+  "year": "All",
+  "revenue_m": 42.93333333333334,
+  "cost_k": 56.57896,
+  "units": 467,
+  "cost_pct": 0.0013178329192546582,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "East",
+  "year": "All",
+  "revenue_m": 26.714285714285708,
+  "cost_k": 44.59547,
+  "units": 314,
+  "cost_pct": 0.001669349144385027,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "East",
+  "year": "All",
+  "revenue_m": 30.47619047619047,
+  "cost_k": 79.43409,
+  "units": 476,
+  "cost_pct": 0.0026064310781250006,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "East",
+  "year": "All",
+  "revenue_m": 17.4,
+  "cost_k": 44.20046,
+  "units": 300,
+  "cost_pct": 0.0025402563218390804,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "East",
+  "year": "2023",
+  "revenue_m": 0.8444444444444443,
+  "cost_k": 6.63087,
+  "units": 22,
+  "cost_pct": 0.00785234605263158,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "East",
+  "year": "2023",
+  "revenue_m": 1.7575757575757576,
+  "cost_k": 6.479520000000001,
+  "units": 61,
+  "cost_pct": 0.003686623448275862,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "East",
+  "year": "2023",
+  "revenue_m": 1.6595744680851066,
+  "cost_k": 6.381219999999999,
+  "units": 64,
+  "cost_pct": 0.003845094102564102,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "East",
+  "year": "2023",
+  "revenue_m": 1.3,
+  "cost_k": 0.48044,
+  "units": 25,
+  "cost_pct": 0.00036956923076923075,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "East",
+  "year": "2023",
+  "revenue_m": 9.2,
+  "cost_k": 10.45466,
+  "units": 100,
+  "cost_pct": 0.0011363760869565218,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "East",
+  "year": "2023",
+  "revenue_m": 4.571428571428571,
+  "cost_k": 8.7672,
+  "units": 71,
+  "cost_pct": 0.0019178250000000004,
+  "claims_per_100": 4.200000000000001
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "East",
+  "year": "2023",
+  "revenue_m": 3.48,
+  "cost_k": 7.6162399999999995,
+  "units": 60,
+  "cost_pct": 0.002188574712643678,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "East",
+  "year": "2024",
+  "revenue_m": 6.473684210526318,
+  "cost_k": 24.51363,
+  "units": 158,
+  "cost_pct": 0.0037866582926829257,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "East",
+  "year": "2024",
+  "revenue_m": 3.3777777777777773,
+  "cost_k": 10.34525,
+  "units": 89,
+  "cost_pct": 0.0030627384868421054,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "East",
+  "year": "2024",
+  "revenue_m": 2.6363636363636362,
+  "cost_k": 14.83618,
+  "units": 91,
+  "cost_pct": 0.0056275165517241385,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "East",
+  "year": "2024",
+  "revenue_m": 5.531914893617021,
+  "cost_k": 45.41345,
+  "units": 213,
+  "cost_pct": 0.008209354423076923,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "East",
+  "year": "2024",
+  "revenue_m": 6.5,
+  "cost_k": 16.70484,
+  "units": 125,
+  "cost_pct": 0.0025699753846153846,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "East",
+  "year": "2024",
+  "revenue_m": 21.46666666666667,
+  "cost_k": 28.80636,
+  "units": 233,
+  "cost_pct": 0.0013419111801242236,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "East",
+  "year": "2024",
+  "revenue_m": 7.285714285714285,
+  "cost_k": 18.1483,
+  "units": 86,
+  "cost_pct": 0.002490943137254902,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "East",
+  "year": "2024",
+  "revenue_m": 6.095238095238094,
+  "cost_k": 19.94721,
+  "units": 95,
+  "cost_pct": 0.0032725891406250006,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "East",
+  "year": "2024",
+  "revenue_m": 9.28,
+  "cost_k": 30.6119,
+  "units": 160,
+  "cost_pct": 0.003298696120689655,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "East",
+  "year": "2025",
+  "revenue_m": 4.3157894736842115,
+  "cost_k": 13.98595,
+  "units": 105,
+  "cost_pct": 0.003240646951219512,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "East",
+  "year": "2025",
+  "revenue_m": 0.8444444444444443,
+  "cost_k": 4.9958800000000005,
+  "units": 22,
+  "cost_pct": 0.005916173684210527,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "East",
+  "year": "2025",
+  "revenue_m": 6.151515151515151,
+  "cost_k": 28.463240000000003,
+  "units": 212,
+  "cost_pct": 0.0046270291625615766,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "East",
+  "year": "2025",
+  "revenue_m": 2.2127659574468086,
+  "cost_k": 12.283430000000001,
+  "units": 85,
+  "cost_pct": 0.005551165480769231,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "East",
+  "year": "2025",
+  "revenue_m": 11.7,
+  "cost_k": 42.759479999999996,
+  "units": 225,
+  "cost_pct": 0.00365465641025641,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "East",
+  "year": "2025",
+  "revenue_m": 12.266666666666667,
+  "cost_k": 17.317940000000004,
+  "units": 133,
+  "cost_pct": 0.0014117885869565218,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "East",
+  "year": "2025",
+  "revenue_m": 19.428571428571427,
+  "cost_k": 26.44717,
+  "units": 229,
+  "cost_pct": 0.0013612513970588237,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "East",
+  "year": "2025",
+  "revenue_m": 19.809523809523807,
+  "cost_k": 50.71968,
+  "units": 310,
+  "cost_pct": 0.002560368461538462,
+  "claims_per_100": 4.200000000000001
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "East",
+  "year": "2025",
+  "revenue_m": 4.64,
+  "cost_k": 5.97232,
+  "units": 80,
+  "cost_pct": 0.0012871379310344826,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "North",
+  "year": "All",
+  "revenue_m": 18.342105263157897,
+  "cost_k": 71.71203999999999,
+  "units": 447,
+  "cost_pct": 0.003909695150645623,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "North",
+  "year": "All",
+  "revenue_m": 10.133333333333333,
+  "cost_k": 61.40031,
+  "units": 267,
+  "cost_pct": 0.006059241118421053,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "North",
+  "year": "All",
+  "revenue_m": 15.818181818181818,
+  "cost_k": 56.97202,
+  "units": 545,
+  "cost_pct": 0.0036016794252873565,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "North",
+  "year": "All",
+  "revenue_m": 7.191489361702128,
+  "cost_k": 42.19392,
+  "units": 277,
+  "cost_pct": 0.005867201893491125,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "North",
+  "year": "All",
+  "revenue_m": 31.2,
+  "cost_k": 90.8015,
+  "units": 600,
+  "cost_pct": 0.002910304487179487,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "North",
+  "year": "All",
+  "revenue_m": 58.26666666666667,
+  "cost_k": 85.23899,
+  "units": 633,
+  "cost_pct": 0.0014629117276887872,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "North",
+  "year": "All",
+  "revenue_m": 33.99999999999999,
+  "cost_k": 56.27328,
+  "units": 400,
+  "cost_pct": 0.0016550964705882357,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "North",
+  "year": "All",
+  "revenue_m": 31.999999999999996,
+  "cost_k": 71.50902,
+  "units": 500,
+  "cost_pct": 0.002234656875,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "North",
+  "year": "All",
+  "revenue_m": 17.4,
+  "cost_k": 68.52817999999999,
+  "units": 300,
+  "cost_pct": 0.003938401149425287,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "North",
+  "year": "2023",
+  "revenue_m": 1.0789473684210529,
+  "cost_k": 6.96522,
+  "units": 26,
+  "cost_pct": 0.00645556975609756,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "North",
+  "year": "2023",
+  "revenue_m": 2.533333333333333,
+  "cost_k": 17.731939999999998,
+  "units": 67,
+  "cost_pct": 0.00699945,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "North",
+  "year": "2023",
+  "revenue_m": 1.7575757575757576,
+  "cost_k": 6.949350000000001,
+  "units": 61,
+  "cost_pct": 0.0039539405172413795,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "North",
+  "year": "2023",
+  "revenue_m": 0.5531914893617021,
+  "cost_k": 3.88032,
+  "units": 21,
+  "cost_pct": 0.007014424615384616,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "North",
+  "year": "2023",
+  "revenue_m": 6.5,
+  "cost_k": 17.295949999999998,
+  "units": 125,
+  "cost_pct": 0.002660915384615384,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "North",
+  "year": "2023",
+  "revenue_m": 24.533333333333335,
+  "cost_k": 37.85171,
+  "units": 267,
+  "cost_pct": 0.0015428686141304346,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "North",
+  "year": "2023",
+  "revenue_m": 4.571428571428571,
+  "cost_k": 6.65073,
+  "units": 71,
+  "cost_pct": 0.0014548471875000003,
+  "claims_per_100": 4.200000000000001
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "North",
+  "year": "2023",
+  "revenue_m": 2.32,
+  "cost_k": 13.90889,
+  "units": 40,
+  "cost_pct": 0.005995211206896551,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "North",
+  "year": "2024",
+  "revenue_m": 7.55263157894737,
+  "cost_k": 31.39761,
+  "units": 184,
+  "cost_pct": 0.004157174843205574,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "North",
+  "year": "2024",
+  "revenue_m": 2.533333333333333,
+  "cost_k": 15.332889999999999,
+  "units": 67,
+  "cost_pct": 0.006052456578947369,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "North",
+  "year": "2024",
+  "revenue_m": 7.909090909090909,
+  "cost_k": 25.984600000000004,
+  "units": 273,
+  "cost_pct": 0.003285409195402299,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "North",
+  "year": "2024",
+  "revenue_m": 3.872340425531915,
+  "cost_k": 24.44773,
+  "units": 149,
+  "cost_pct": 0.00631342478021978,
+  "claims_per_100": 4.700000000000001
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "North",
+  "year": "2024",
+  "revenue_m": 9.1,
+  "cost_k": 28.15557,
+  "units": 175,
+  "cost_pct": 0.003094018681318681,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "North",
+  "year": "2024",
+  "revenue_m": 15.333333333333336,
+  "cost_k": 21.2028,
+  "units": 167,
+  "cost_pct": 0.0013827913043478258,
+  "claims_per_100": 2.9999999999999996
+ },
+ {
+  "model": "Titan-X2",
+  "region": "North",
+  "year": "2024",
+  "revenue_m": 9.714285714285714,
+  "cost_k": 16.52677,
+  "units": 114,
+  "cost_pct": 0.0017012851470588237,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "North",
+  "year": "2024",
+  "revenue_m": 6.095238095238094,
+  "cost_k": 13.44093,
+  "units": 95,
+  "cost_pct": 0.0022051525781250003,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "North",
+  "year": "2024",
+  "revenue_m": 4.64,
+  "cost_k": 16.73522,
+  "units": 80,
+  "cost_pct": 0.003606728448275862,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "North",
+  "year": "2025",
+  "revenue_m": 9.710526315789476,
+  "cost_k": 33.34921,
+  "units": 237,
+  "cost_pct": 0.003434335989159891,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "North",
+  "year": "2025",
+  "revenue_m": 5.066666666666666,
+  "cost_k": 28.33548,
+  "units": 133,
+  "cost_pct": 0.005592528947368422,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "North",
+  "year": "2025",
+  "revenue_m": 6.151515151515151,
+  "cost_k": 24.03807,
+  "units": 212,
+  "cost_pct": 0.003907666551724138,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "North",
+  "year": "2025",
+  "revenue_m": 2.7659574468085104,
+  "cost_k": 13.865870000000001,
+  "units": 106,
+  "cost_pct": 0.005013045307692308,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "North",
+  "year": "2025",
+  "revenue_m": 15.6,
+  "cost_k": 45.34998,
+  "units": 300,
+  "cost_pct": 0.00290705,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "North",
+  "year": "2025",
+  "revenue_m": 18.4,
+  "cost_k": 26.18448,
+  "units": 200,
+  "cost_pct": 0.0014230695652173912,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "North",
+  "year": "2025",
+  "revenue_m": 24.285714285714285,
+  "cost_k": 39.74651,
+  "units": 286,
+  "cost_pct": 0.0016366210000000002,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "North",
+  "year": "2025",
+  "revenue_m": 21.33333333333333,
+  "cost_k": 51.41736,
+  "units": 333,
+  "cost_pct": 0.0024101887500000006,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "North",
+  "year": "2025",
+  "revenue_m": 10.44,
+  "cost_k": 37.88407,
+  "units": 180,
+  "cost_pct": 0.003628742337164751,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "South",
+  "year": "All",
+  "revenue_m": 11.86842105263158,
+  "cost_k": 98.69026000000001,
+  "units": 289,
+  "cost_pct": 0.008315365587583147,
+  "claims_per_100": 3.7999999999999994
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "South",
+  "year": "All",
+  "revenue_m": 6.755555555555555,
+  "cost_k": 73.04392,
+  "units": 178,
+  "cost_pct": 0.010812422368421053,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "South",
+  "year": "All",
+  "revenue_m": 13.181818181818182,
+  "cost_k": 158.36863,
+  "units": 455,
+  "cost_pct": 0.012014171931034483,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "South",
+  "year": "All",
+  "revenue_m": 8.297872340425531,
+  "cost_k": 210.54315,
+  "units": 319,
+  "cost_pct": 0.025373148846153847,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "South",
+  "year": "All",
+  "revenue_m": 16.9,
+  "cost_k": 148.83831,
+  "units": 325,
+  "cost_pct": 0.008807000591715975,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "South",
+  "year": "All",
+  "revenue_m": 33.733333333333334,
+  "cost_k": 104.27583,
+  "units": 367,
+  "cost_pct": 0.0030911807312252963,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "South",
+  "year": "All",
+  "revenue_m": 21.857142857142854,
+  "cost_k": 92.48015,
+  "units": 257,
+  "cost_pct": 0.00423111797385621,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "South",
+  "year": "All",
+  "revenue_m": 25.904761904761898,
+  "cost_k": 179.39774,
+  "units": 405,
+  "cost_pct": 0.006925280404411766,
+  "claims_per_100": 4.200000000000001
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "South",
+  "year": "All",
+  "revenue_m": 16.24,
+  "cost_k": 165.36404000000002,
+  "units": 280,
+  "cost_pct": 0.010182514778325123,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "South",
+  "year": "2023",
+  "revenue_m": 2.1578947368421058,
+  "cost_k": 20.90034,
+  "units": 53,
+  "cost_pct": 0.009685523414634144,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "South",
+  "year": "2023",
+  "revenue_m": 0.8444444444444443,
+  "cost_k": 9.981959999999999,
+  "units": 22,
+  "cost_pct": 0.011820742105263158,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "South",
+  "year": "2023",
+  "revenue_m": 3.515151515151515,
+  "cost_k": 31.69321,
+  "units": 121,
+  "cost_pct": 0.009016171810344828,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "South",
+  "year": "2023",
+  "revenue_m": 2.7659574468085104,
+  "cost_k": 85.52738000000001,
+  "units": 106,
+  "cost_pct": 0.030921437384615388,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "South",
+  "year": "2023",
+  "revenue_m": 2.6,
+  "cost_k": 23.04123,
+  "units": 50,
+  "cost_pct": 0.008862011538461539,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "South",
+  "year": "2023",
+  "revenue_m": 9.2,
+  "cost_k": 16.75469,
+  "units": 100,
+  "cost_pct": 0.001821161956521739,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "South",
+  "year": "2023",
+  "revenue_m": 2.4285714285714284,
+  "cost_k": 7.8026100000000005,
+  "units": 29,
+  "cost_pct": 0.003212839411764707,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "South",
+  "year": "2023",
+  "revenue_m": 4.571428571428571,
+  "cost_k": 21.524510000000003,
+  "units": 71,
+  "cost_pct": 0.004708486562500001,
+  "claims_per_100": 4.200000000000001
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "South",
+  "year": "2023",
+  "revenue_m": 2.32,
+  "cost_k": 22.61717,
+  "units": 40,
+  "cost_pct": 0.009748780172413794,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "South",
+  "year": "2024",
+  "revenue_m": 4.3157894736842115,
+  "cost_k": 40.710229999999996,
+  "units": 105,
+  "cost_pct": 0.009432858170731705,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "South",
+  "year": "2024",
+  "revenue_m": 2.533333333333333,
+  "cost_k": 15.421470000000001,
+  "units": 67,
+  "cost_pct": 0.0060874223684210535,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "South",
+  "year": "2024",
+  "revenue_m": 1.7575757575757576,
+  "cost_k": 17.348029999999998,
+  "units": 61,
+  "cost_pct": 0.009870430862068964,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "South",
+  "year": "2024",
+  "revenue_m": 2.7659574468085104,
+  "cost_k": 65.40255,
+  "units": 106,
+  "cost_pct": 0.02364553730769231,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "South",
+  "year": "2024",
+  "revenue_m": 3.9,
+  "cost_k": 25.985949999999995,
+  "units": 75,
+  "cost_pct": 0.006663064102564102,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "South",
+  "year": "2024",
+  "revenue_m": 6.133333333333334,
+  "cost_k": 21.58397,
+  "units": 67,
+  "cost_pct": 0.0035191255434782608,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "South",
+  "year": "2024",
+  "revenue_m": 7.285714285714285,
+  "cost_k": 30.055010000000003,
+  "units": 86,
+  "cost_pct": 0.004125197450980393,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "South",
+  "year": "2024",
+  "revenue_m": 9.142857142857142,
+  "cost_k": 79.34829,
+  "units": 143,
+  "cost_pct": 0.008678719218750002,
+  "claims_per_100": 4.200000000000001
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "South",
+  "year": "2024",
+  "revenue_m": 6.96,
+  "cost_k": 66.83666000000001,
+  "units": 120,
+  "cost_pct": 0.009602968390804599,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "South",
+  "year": "2025",
+  "revenue_m": 5.394736842105264,
+  "cost_k": 37.07969,
+  "units": 132,
+  "cost_pct": 0.006873308390243902,
+  "claims_per_100": 3.7999999999999994
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "South",
+  "year": "2025",
+  "revenue_m": 3.3777777777777773,
+  "cost_k": 47.64049,
+  "units": 89,
+  "cost_pct": 0.014104092434210527,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "South",
+  "year": "2025",
+  "revenue_m": 7.909090909090909,
+  "cost_k": 109.32739,
+  "units": 273,
+  "cost_pct": 0.013823003333333334,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "South",
+  "year": "2025",
+  "revenue_m": 2.7659574468085104,
+  "cost_k": 59.61322,
+  "units": 106,
+  "cost_pct": 0.02155247184615385,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "South",
+  "year": "2025",
+  "revenue_m": 10.4,
+  "cost_k": 99.81113,
+  "units": 200,
+  "cost_pct": 0.00959722403846154,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "South",
+  "year": "2025",
+  "revenue_m": 18.4,
+  "cost_k": 65.93717,
+  "units": 200,
+  "cost_pct": 0.0035835418478260867,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "South",
+  "year": "2025",
+  "revenue_m": 12.142857142857142,
+  "cost_k": 54.62253,
+  "units": 143,
+  "cost_pct": 0.004498326,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "South",
+  "year": "2025",
+  "revenue_m": 12.190476190476188,
+  "cost_k": 78.52494,
+  "units": 190,
+  "cost_pct": 0.006441498984375001,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "South",
+  "year": "2025",
+  "revenue_m": 6.96,
+  "cost_k": 75.91020999999999,
+  "units": 120,
+  "cost_pct": 0.010906639367816091,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "West",
+  "year": "All",
+  "revenue_m": 15.10526315789474,
+  "cost_k": 173.77713999999997,
+  "units": 368,
+  "cost_pct": 0.011504409965156791,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "West",
+  "year": "All",
+  "revenue_m": 10.133333333333333,
+  "cost_k": 140.42979,
+  "units": 267,
+  "cost_pct": 0.013858202960526318,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "West",
+  "year": "All",
+  "revenue_m": 14.93939393939394,
+  "cost_k": 137.02783000000002,
+  "units": 515,
+  "cost_pct": 0.009172248255578094,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "West",
+  "year": "All",
+  "revenue_m": 6.085106382978723,
+  "cost_k": 133.91459,
+  "units": 234,
+  "cost_pct": 0.02200694311188811,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "West",
+  "year": "All",
+  "revenue_m": 24.7,
+  "cost_k": 178.3113,
+  "units": 475,
+  "cost_pct": 0.0072190809716599184,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "West",
+  "year": "All",
+  "revenue_m": 52.13333333333333,
+  "cost_k": 209.60382,
+  "units": 567,
+  "cost_pct": 0.004020533631713555,
+  "claims_per_100": 2.9999999999999996
+ },
+ {
+  "model": "Titan-X2",
+  "region": "West",
+  "year": "All",
+  "revenue_m": 36.42857142857142,
+  "cost_k": 176.57155,
+  "units": 429,
+  "cost_pct": 0.004847062156862745,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "West",
+  "year": "All",
+  "revenue_m": 38.09523809523809,
+  "cost_k": 305.07281,
+  "units": 595,
+  "cost_pct": 0.0080081612625,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "West",
+  "year": "All",
+  "revenue_m": 26.68,
+  "cost_k": 279.83188,
+  "units": 460,
+  "cost_pct": 0.010488451274362818,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "West",
+  "year": "2023",
+  "revenue_m": 3.236842105263159,
+  "cost_k": 42.47261,
+  "units": 79,
+  "cost_pct": 0.013121619349593492,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "West",
+  "year": "2023",
+  "revenue_m": 2.533333333333333,
+  "cost_k": 29.56418,
+  "units": 67,
+  "cost_pct": 0.01167007105263158,
+  "claims_per_100": 4.500000000000001
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "West",
+  "year": "2023",
+  "revenue_m": 2.6363636363636362,
+  "cost_k": 11.397450000000001,
+  "units": 91,
+  "cost_pct": 0.004323170689655173,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "West",
+  "year": "2023",
+  "revenue_m": 0.5531914893617021,
+  "cost_k": 13.3219,
+  "units": 21,
+  "cost_pct": 0.024081896153846153,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "West",
+  "year": "2023",
+  "revenue_m": 6.5,
+  "cost_k": 29.29675,
+  "units": 125,
+  "cost_pct": 0.0045071923076923075,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "West",
+  "year": "2023",
+  "revenue_m": 15.333333333333336,
+  "cost_k": 61.15696,
+  "units": 167,
+  "cost_pct": 0.003988497391304347,
+  "claims_per_100": 2.9999999999999996
+ },
+ {
+  "model": "Titan-X2",
+  "region": "West",
+  "year": "2023",
+  "revenue_m": 9.714285714285714,
+  "cost_k": 34.65615,
+  "units": 114,
+  "cost_pct": 0.0035675448529411766,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "West",
+  "year": "2023",
+  "revenue_m": 12.190476190476188,
+  "cost_k": 114.25901,
+  "units": 190,
+  "cost_pct": 0.009372809414062502,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "West",
+  "year": "2023",
+  "revenue_m": 1.16,
+  "cost_k": 9.82476,
+  "units": 20,
+  "cost_pct": 0.008469620689655172,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "West",
+  "year": "2024",
+  "revenue_m": 6.473684210526318,
+  "cost_k": 76.05001999999999,
+  "units": 158,
+  "cost_pct": 0.011747564065040647,
+  "claims_per_100": 3.8
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "West",
+  "year": "2024",
+  "revenue_m": 3.3777777777777773,
+  "cost_k": 45.3745,
+  "units": 89,
+  "cost_pct": 0.013433240131578948,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "West",
+  "year": "2024",
+  "revenue_m": 4.393939393939394,
+  "cost_k": 50.31776,
+  "units": 152,
+  "cost_pct": 0.011451628137931037,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "West",
+  "year": "2024",
+  "revenue_m": 2.2127659574468086,
+  "cost_k": 56.29168,
+  "units": 85,
+  "cost_pct": 0.025439509230769233,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "West",
+  "year": "2024",
+  "revenue_m": 9.1,
+  "cost_k": 61.72307,
+  "units": 175,
+  "cost_pct": 0.006782754945054945,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "West",
+  "year": "2024",
+  "revenue_m": 12.266666666666667,
+  "cost_k": 55.72278,
+  "units": 133,
+  "cost_pct": 0.004542617934782608,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "West",
+  "year": "2024",
+  "revenue_m": 7.285714285714285,
+  "cost_k": 29.20021,
+  "units": 86,
+  "cost_pct": 0.004007871960784315,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "West",
+  "year": "2024",
+  "revenue_m": 12.190476190476188,
+  "cost_k": 85.16433,
+  "units": 190,
+  "cost_pct": 0.006986136445312502,
+  "claims_per_100": 4.2
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "West",
+  "year": "2024",
+  "revenue_m": 10.44,
+  "cost_k": 100.82422,
+  "units": 180,
+  "cost_pct": 0.009657492337164751,
+  "claims_per_100": 5.0
+ },
+ {
+  "model": "Atlas-A1",
+  "region": "West",
+  "year": "2025",
+  "revenue_m": 5.394736842105264,
+  "cost_k": 55.25451,
+  "units": 132,
+  "cost_pct": 0.010242299414634145,
+  "claims_per_100": 3.7999999999999994
+ },
+ {
+  "model": "Atlas-A2",
+  "region": "West",
+  "year": "2025",
+  "revenue_m": 4.222222222222222,
+  "cost_k": 65.49111,
+  "units": 111,
+  "cost_pct": 0.015511052368421053,
+  "claims_per_100": 4.5
+ },
+ {
+  "model": "Cruiser-C1",
+  "region": "West",
+  "year": "2025",
+  "revenue_m": 7.909090909090909,
+  "cost_k": 75.31262,
+  "units": 273,
+  "cost_pct": 0.009522285287356321,
+  "claims_per_100": 3.3000000000000003
+ },
+ {
+  "model": "Cruiser-C2",
+  "region": "West",
+  "year": "2025",
+  "revenue_m": 3.319148936170213,
+  "cost_k": 64.30101,
+  "units": 128,
+  "cost_pct": 0.019372740192307693,
+  "claims_per_100": 4.7
+ },
+ {
+  "model": "Ranger-R1",
+  "region": "West",
+  "year": "2025",
+  "revenue_m": 9.1,
+  "cost_k": 87.29147999999999,
+  "units": 175,
+  "cost_pct": 0.00959247032967033,
+  "claims_per_100": 4.0
+ },
+ {
+  "model": "Titan-X1",
+  "region": "West",
+  "year": "2025",
+  "revenue_m": 24.533333333333335,
+  "cost_k": 92.72408,
+  "units": 267,
+  "cost_pct": 0.003779514130434782,
+  "claims_per_100": 3.0
+ },
+ {
+  "model": "Titan-X2",
+  "region": "West",
+  "year": "2025",
+  "revenue_m": 19.428571428571427,
+  "cost_k": 112.71519,
+  "units": 229,
+  "cost_pct": 0.005801517132352942,
+  "claims_per_100": 3.5000000000000004
+ },
+ {
+  "model": "Voyager-V1",
+  "region": "West",
+  "year": "2025",
+  "revenue_m": 13.714285714285714,
+  "cost_k": 105.64947000000001,
+  "units": 214,
+  "cost_pct": 0.007703607187500001,
+  "claims_per_100": 4.200000000000001
+ },
+ {
+  "model": "Voyager-V2",
+  "region": "West",
+  "year": "2025",
+  "revenue_m": 15.08,
+  "cost_k": 169.1829,
+  "units": 260,
+  "cost_pct": 0.01121902519893899,
+  "claims_per_100": 5.0
+ }
+]

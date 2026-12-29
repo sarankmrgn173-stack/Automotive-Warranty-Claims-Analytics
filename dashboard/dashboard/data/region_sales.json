@@ -1,0 +1,142 @@
+[
+ {
+  "region_name": "Central",
+  "year": "All",
+  "units": 4628,
+  "revenue_m": 254.2150486144439,
+  "cost_pct": 0.007693879495569998
+ },
+ {
+  "region_name": "East",
+  "year": "All",
+  "units": 3054,
+  "revenue_m": 172.8296597392902,
+  "cost_pct": 0.0026562706927301468
+ },
+ {
+  "region_name": "North",
+  "year": "All",
+  "units": 3969,
+  "revenue_m": 224.35177644304187,
+  "cost_pct": 0.002695005448969567
+ },
+ {
+  "region_name": "South",
+  "year": "All",
+  "units": 2875,
+  "revenue_m": 154.73890522566896,
+  "cost_pct": 0.007955349226522733
+ },
+ {
+  "region_name": "West",
+  "year": "All",
+  "units": 3910,
+  "revenue_m": 224.3002396707436,
+  "cost_pct": 0.007733120180995702
+ },
+ {
+  "region_name": "Central",
+  "year": "2023",
+  "units": 850,
+  "revenue_m": 44.7242670829233,
+  "cost_pct": 0.008598323127062064
+ },
+ {
+  "region_name": "East",
+  "year": "2023",
+  "units": 403,
+  "revenue_m": 22.81302324153388,
+  "cost_pct": 0.002051904717073029
+ },
+ {
+  "region_name": "North",
+  "year": "2023",
+  "units": 678,
+  "revenue_m": 43.84780985345375,
+  "cost_pct": 0.002536822486043472
+ },
+ {
+  "region_name": "South",
+  "year": "2023",
+  "units": 592,
+  "revenue_m": 30.403448143246575,
+  "cost_pct": 0.00788868087823373
+ },
+ {
+  "region_name": "West",
+  "year": "2023",
+  "units": 874,
+  "revenue_m": 53.85782580241706,
+  "cost_pct": 0.00642338907755304
+ },
+ {
+  "region_name": "Central",
+  "year": "2024",
+  "units": 1643,
+  "revenue_m": 89.17921764436882,
+  "cost_pct": 0.007382290934928055
+ },
+ {
+  "region_name": "East",
+  "year": "2024",
+  "units": 1250,
+  "revenue_m": 68.6473595659038,
+  "cost_pct": 0.003049310582718609
+ },
+ {
+  "region_name": "North",
+  "year": "2024",
+  "units": 1304,
+  "revenue_m": 66.75025338976067,
+  "cost_pct": 0.002894732382089206
+ },
+ {
+  "region_name": "South",
+  "year": "2024",
+  "units": 829,
+  "revenue_m": 44.79456077330657,
+  "cost_pct": 0.008096790184761251
+ },
+ {
+  "region_name": "West",
+  "year": "2024",
+  "units": 1248,
+  "revenue_m": 67.74102448254743,
+  "cost_pct": 0.008276647338636704
+ },
+ {
+  "region_name": "Central",
+  "year": "2025",
+  "units": 2135,
+  "revenue_m": 120.31156388715179,
+  "cost_pct": 0.007588624821271236
+ },
+ {
+  "region_name": "East",
+  "year": "2025",
+  "units": 1401,
+  "revenue_m": 81.36927693185253,
+  "cost_pct": 0.002494124289318293
+ },
+ {
+  "region_name": "North",
+  "year": "2025",
+  "units": 1988,
+  "revenue_m": 113.75371319982742,
+  "cost_pct": 0.002638780058745857
+ },
+ {
+  "region_name": "South",
+  "year": "2025",
+  "units": 1453,
+  "revenue_m": 79.5408963091158,
+  "cost_pct": 0.007901177874053884
+ },
+ {
+  "region_name": "West",
+  "year": "2025",
+  "units": 1788,
+  "revenue_m": 102.70138938577908,
+  "cost_pct": 0.008061452478408644
+ }
+]

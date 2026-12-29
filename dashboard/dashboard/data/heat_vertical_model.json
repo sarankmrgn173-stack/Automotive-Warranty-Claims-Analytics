@@ -1,0 +1,8906 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 18
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 23
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 18
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 16
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 19
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 17
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 22
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 24
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 27
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 15
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 6
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 8
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 7
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 8
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 5
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Clutch",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "EATS",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Electrical",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A1",
+  "vertical": "Steering",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Atlas-A2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Clutch",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "EATS",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Clutch",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Cruiser-C2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Brake",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Electrical",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Ranger-R1",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Brake",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "EATS",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Electrical",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Titan-X2",
+  "vertical": "Steering",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "EATS",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Electrical",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Engine",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V1",
+  "vertical": "Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Brake",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Clutch",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "EATS",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Electrical",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Engine",
+  "claims": 0
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "model": "Voyager-V2",
+  "vertical": "Steering",
+  "claims": 0
+ }
+]

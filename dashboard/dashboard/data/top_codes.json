@@ -1,0 +1,1442 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 25
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 23
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "code": "C036 \u00b7 Steering",
+  "claims": 23
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "code": "C032 \u00b7 Electrical",
+  "claims": 22
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "code": "C028 \u00b7 Electrical",
+  "claims": 21
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "code": "C021 \u00b7 EATS",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "code": "C045 \u00b7 Brake",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "code": "C027 \u00b7 Electrical",
+  "claims": 19
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "code": "C006 \u00b7 Engine",
+  "claims": 19
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "code": "C028 \u00b7 Electrical",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "code": "C037 \u00b7 Steering",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "code": "C025 \u00b7 Electrical",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "code": "C018 \u00b7 EATS",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "code": "C036 \u00b7 Steering",
+  "claims": 5
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "code": "C015 \u00b7 Clutch",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "code": "C020 \u00b7 EATS",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "code": "C023 \u00b7 EATS",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "code": "C005 \u00b7 Engine",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "code": "C004 \u00b7 Engine",
+  "claims": 4
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "code": "C036 \u00b7 Steering",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "code": "C006 \u00b7 Engine",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "code": "C030 \u00b7 Electrical",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "code": "C018 \u00b7 EATS",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "code": "C024 \u00b7 EATS",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "code": "C010 \u00b7 Clutch",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "code": "C027 \u00b7 Electrical",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "code": "C032 \u00b7 Electrical",
+  "claims": 14
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 13
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 12
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "code": "C043 \u00b7 Brake",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "code": "C021 \u00b7 EATS",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "code": "C045 \u00b7 Brake",
+  "claims": 11
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "code": "C012 \u00b7 Clutch",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "code": "C030 \u00b7 Electrical",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "code": "C016 \u00b7 Clutch",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "code": "C027 \u00b7 Electrical",
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 10
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "code": "C032 \u00b7 Electrical",
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "code": "C040 \u00b7 Steering",
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "code": "C012 \u00b7 Clutch",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "code": "C041 \u00b7 Brake",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "code": "C021 \u00b7 EATS",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "code": "C015 \u00b7 Clutch",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "code": "C035 \u00b7 Steering",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "code": "C023 \u00b7 EATS",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "code": "C003 \u00b7 Engine",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "code": "C020 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "code": "C046 \u00b7 Brake",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "code": "C043 \u00b7 Brake",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "code": "C025 \u00b7 Electrical",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "code": "C023 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "code": "C004 \u00b7 Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "code": "C002 \u00b7 Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "code": "C007 \u00b7 Engine",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "code": "C041 \u00b7 Brake",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "code": "C040 \u00b7 Steering",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "code": "C032 \u00b7 Electrical",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "code": "C015 \u00b7 Clutch",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "code": "C021 \u00b7 EATS",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "code": "C035 \u00b7 Steering",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "code": "C003 \u00b7 Engine",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "code": "C012 \u00b7 Clutch",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "code": "C001 \u00b7 Engine",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "code": "C032 \u00b7 Electrical",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "code": "C045 \u00b7 Brake",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "code": "C019 \u00b7 EATS",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "code": "C038 \u00b7 Steering",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "code": "C024 \u00b7 EATS",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "code": "C031 \u00b7 Electrical",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "code": "C040 \u00b7 Steering",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "code": "C003 \u00b7 Engine",
+  "claims": 7
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "code": "C004 \u00b7 Engine",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "code": "C045 \u00b7 Brake",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "code": "C043 \u00b7 Brake",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "code": "C036 \u00b7 Steering",
+  "claims": 5
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "code": "C030 \u00b7 Electrical",
+  "claims": 5
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "code": "C010 \u00b7 Clutch",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "code": "C023 \u00b7 EATS",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "code": "C015 \u00b7 Clutch",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "code": "C042 \u00b7 Brake",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "code": "C015 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "code": "C036 \u00b7 Steering",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "code": "C031 \u00b7 Electrical",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "code": "C002 \u00b7 Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "code": "C003 \u00b7 Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "code": "C019 \u00b7 EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "code": "C004 \u00b7 Engine",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "code": "C024 \u00b7 EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "code": "C022 \u00b7 EATS",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "code": "C028 \u00b7 Electrical",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "code": "C045 \u00b7 Brake",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "code": "C016 \u00b7 Clutch",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "code": "C010 \u00b7 Clutch",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "code": "C025 \u00b7 Electrical",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "code": "C030 \u00b7 Electrical",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "code": "C018 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "code": "C006 \u00b7 Engine",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "code": "C023 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "code": "C043 \u00b7 Brake",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "code": "C046 \u00b7 Brake",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "code": "C003 \u00b7 Engine",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "code": "C043 \u00b7 Brake",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "code": "C042 \u00b7 Brake",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "code": "C034 \u00b7 Steering",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "code": "C004 \u00b7 Engine",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "code": "C036 \u00b7 Steering",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "code": "C032 \u00b7 Electrical",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "code": "C041 \u00b7 Brake",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "code": "C045 \u00b7 Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "code": "C006 \u00b7 Engine",
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "code": "C018 \u00b7 EATS",
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "code": "C005 \u00b7 Engine",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "code": "C029 \u00b7 Electrical",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "code": "C042 \u00b7 Brake",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "code": "C012 \u00b7 Clutch",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "code": "C032 \u00b7 Electrical",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "code": "C027 \u00b7 Electrical",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 5
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "code": "C004 \u00b7 Engine",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "code": "C020 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "code": "C028 \u00b7 Electrical",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "code": "C012 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "code": "C001 \u00b7 Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "code": "C007 \u00b7 Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "code": "C006 \u00b7 Engine",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "code": "C017 \u00b7 EATS",
+  "claims": 1
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "code": "C006 \u00b7 Engine",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "code": "C002 \u00b7 Engine",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "code": "C007 \u00b7 Engine",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "code": "C005 \u00b7 Engine",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "code": "C018 \u00b7 EATS",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "code": "C004 \u00b7 Engine",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "code": "C044 \u00b7 Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "code": "C042 \u00b7 Brake",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "code": "C021 \u00b7 EATS",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "code": "C029 \u00b7 Electrical",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "code": "C023 \u00b7 EATS",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "code": "C032 \u00b7 Electrical",
+  "claims": 4
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "code": "C005 \u00b7 Engine",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "code": "C027 \u00b7 Electrical",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "code": "C042 \u00b7 Brake",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "code": "C018 \u00b7 EATS",
+  "claims": 3
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "code": "C041 \u00b7 Brake",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "code": "C006 \u00b7 Engine",
+  "claims": 7
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "code": "C035 \u00b7 Steering",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "code": "C037 \u00b7 Steering",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "code": "C028 \u00b7 Electrical",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "code": "C016 \u00b7 Clutch",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "code": "C021 \u00b7 EATS",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "code": "C012 \u00b7 Clutch",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "code": "C018 \u00b7 EATS",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "code": "C002 \u00b7 Engine",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "code": "C028 \u00b7 Electrical",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "code": "C006 \u00b7 Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "code": "C013 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "code": "C021 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "code": "C018 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "code": "C016 \u00b7 Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "code": "C012 \u00b7 Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "code": "C022 \u00b7 EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "code": "C023 \u00b7 EATS",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "code": "C006 \u00b7 Engine",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "code": "C003 \u00b7 Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "code": "C036 \u00b7 Steering",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "code": "C043 \u00b7 Brake",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "code": "C017 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "code": "C012 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "code": "C035 \u00b7 Steering",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "code": "C037 \u00b7 Steering",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "code": "C030 \u00b7 Electrical",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "code": "C002 \u00b7 Engine",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "code": "C016 \u00b7 Clutch",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "code": "C035 \u00b7 Steering",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "code": "C015 \u00b7 Clutch",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "code": "C026 \u00b7 Electrical",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "code": "C030 \u00b7 Electrical",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "code": "C020 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "code": "C014 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "code": "C007 \u00b7 Engine",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "code": "C006 \u00b7 Engine",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 7
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "code": "C027 \u00b7 Electrical",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "code": "C028 \u00b7 Electrical",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "code": "C017 \u00b7 EATS",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "code": "C037 \u00b7 Steering",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "code": "C045 \u00b7 Brake",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "code": "C024 \u00b7 EATS",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "code": "C025 \u00b7 Electrical",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "code": "C016 \u00b7 Clutch",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "code": "C037 \u00b7 Steering",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "code": "C005 \u00b7 Engine",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "code": "C025 \u00b7 Electrical",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "code": "C027 \u00b7 Electrical",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "code": "C014 \u00b7 Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "code": "C001 \u00b7 Engine",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "code": "C010 \u00b7 Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "code": "C017 \u00b7 EATS",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "code": "C016 \u00b7 Clutch",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "code": "C036 \u00b7 Steering",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "code": "C024 \u00b7 EATS",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "code": "C034 \u00b7 Steering",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "code": "C017 \u00b7 EATS",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "code": "C016 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "code": "C019 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "code": "C007 \u00b7 Engine",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "code": "C021 \u00b7 EATS",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "code": "C033 \u00b7 Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "code": "C009 \u00b7 Clutch",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "code": "C028 \u00b7 Electrical",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "code": "C045 \u00b7 Brake",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "code": "C029 \u00b7 Electrical",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "code": "C011 \u00b7 Clutch",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "code": "C008 \u00b7 Engine",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "code": "C030 \u00b7 Electrical",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "code": "C046 \u00b7 Brake",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "code": "C039 \u00b7 Steering",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "code": "C037 \u00b7 Steering",
+  "claims": 2
+ }
+]

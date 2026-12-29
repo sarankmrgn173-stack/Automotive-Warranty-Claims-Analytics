@@ -1,0 +1,1298 @@
+[
+ {
+  "region": "All",
+  "year": "All",
+  "bucket": "0k\u20132.5k",
+  "claims": 96
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "bucket": "2.5k\u20135k",
+  "claims": 138
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "bucket": "5k\u20137.5k",
+  "claims": 146
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "bucket": "7.5k\u201310k",
+  "claims": 91
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "bucket": "10k\u201312.5k",
+  "claims": 61
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "bucket": "12.5k\u201315k",
+  "claims": 79
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "bucket": "15k\u201317.5k",
+  "claims": 57
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "bucket": "17.5k\u201320k",
+  "claims": 34
+ },
+ {
+  "region": "All",
+  "year": "All",
+  "bucket": "20k+",
+  "claims": 17
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "bucket": "0k\u20132.5k",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "bucket": "2.5k\u20135k",
+  "claims": 17
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "bucket": "5k\u20137.5k",
+  "claims": 28
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "bucket": "7.5k\u201310k",
+  "claims": 17
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "bucket": "10k\u201312.5k",
+  "claims": 10
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "bucket": "12.5k\u201315k",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "bucket": "15k\u201317.5k",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "bucket": "17.5k\u201320k",
+  "claims": 9
+ },
+ {
+  "region": "All",
+  "year": "2023",
+  "bucket": "20k+",
+  "claims": 3
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "bucket": "0k\u20132.5k",
+  "claims": 32
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "bucket": "2.5k\u20135k",
+  "claims": 58
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "bucket": "5k\u20137.5k",
+  "claims": 48
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "bucket": "7.5k\u201310k",
+  "claims": 29
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "bucket": "10k\u201312.5k",
+  "claims": 20
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "bucket": "12.5k\u201315k",
+  "claims": 26
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "bucket": "15k\u201317.5k",
+  "claims": 19
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "bucket": "17.5k\u201320k",
+  "claims": 7
+ },
+ {
+  "region": "All",
+  "year": "2024",
+  "bucket": "20k+",
+  "claims": 8
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "bucket": "0k\u20132.5k",
+  "claims": 44
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "bucket": "2.5k\u20135k",
+  "claims": 63
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "bucket": "5k\u20137.5k",
+  "claims": 70
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "bucket": "7.5k\u201310k",
+  "claims": 45
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "bucket": "10k\u201312.5k",
+  "claims": 31
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "bucket": "12.5k\u201315k",
+  "claims": 33
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "bucket": "15k\u201317.5k",
+  "claims": 31
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "bucket": "17.5k\u201320k",
+  "claims": 18
+ },
+ {
+  "region": "All",
+  "year": "2025",
+  "bucket": "20k+",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "bucket": "0k\u20132.5k",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "bucket": "2.5k\u20135k",
+  "claims": 17
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "bucket": "5k\u20137.5k",
+  "claims": 27
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "bucket": "7.5k\u201310k",
+  "claims": 30
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "bucket": "10k\u201312.5k",
+  "claims": 28
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "bucket": "12.5k\u201315k",
+  "claims": 37
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "bucket": "15k\u201317.5k",
+  "claims": 19
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "bucket": "17.5k\u201320k",
+  "claims": 12
+ },
+ {
+  "region": "Central",
+  "year": "All",
+  "bucket": "20k+",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "bucket": "0k\u20132.5k",
+  "claims": 0
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "bucket": "2.5k\u20135k",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "bucket": "5k\u20137.5k",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "bucket": "7.5k\u201310k",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "bucket": "10k\u201312.5k",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "bucket": "12.5k\u201315k",
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "bucket": "15k\u201317.5k",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "bucket": "17.5k\u201320k",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2023",
+  "bucket": "20k+",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "bucket": "0k\u20132.5k",
+  "claims": 2
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "bucket": "2.5k\u20135k",
+  "claims": 10
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "bucket": "5k\u20137.5k",
+  "claims": 8
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "bucket": "7.5k\u201310k",
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "bucket": "10k\u201312.5k",
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "bucket": "12.5k\u201315k",
+  "claims": 13
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "bucket": "15k\u201317.5k",
+  "claims": 7
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "bucket": "17.5k\u201320k",
+  "claims": 4
+ },
+ {
+  "region": "Central",
+  "year": "2024",
+  "bucket": "20k+",
+  "claims": 1
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "bucket": "0k\u20132.5k",
+  "claims": 3
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "bucket": "2.5k\u20135k",
+  "claims": 5
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "bucket": "5k\u20137.5k",
+  "claims": 13
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "bucket": "7.5k\u201310k",
+  "claims": 16
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "bucket": "10k\u201312.5k",
+  "claims": 13
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "bucket": "12.5k\u201315k",
+  "claims": 15
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "bucket": "15k\u201317.5k",
+  "claims": 9
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "bucket": "17.5k\u201320k",
+  "claims": 6
+ },
+ {
+  "region": "Central",
+  "year": "2025",
+  "bucket": "20k+",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "bucket": "0k\u20132.5k",
+  "claims": 38
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "bucket": "2.5k\u20135k",
+  "claims": 43
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "bucket": "5k\u20137.5k",
+  "claims": 33
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "bucket": "7.5k\u201310k",
+  "claims": 6
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "bucket": "10k\u201312.5k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "bucket": "12.5k\u201315k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "bucket": "15k\u201317.5k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "bucket": "17.5k\u201320k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "All",
+  "bucket": "20k+",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "bucket": "0k\u20132.5k",
+  "claims": 9
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "bucket": "2.5k\u20135k",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "bucket": "5k\u20137.5k",
+  "claims": 4
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "bucket": "7.5k\u201310k",
+  "claims": 1
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "bucket": "10k\u201312.5k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "bucket": "12.5k\u201315k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "bucket": "15k\u201317.5k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "bucket": "17.5k\u201320k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2023",
+  "bucket": "20k+",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "bucket": "0k\u20132.5k",
+  "claims": 13
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "bucket": "2.5k\u20135k",
+  "claims": 17
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "bucket": "5k\u20137.5k",
+  "claims": 17
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "bucket": "7.5k\u201310k",
+  "claims": 3
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "bucket": "10k\u201312.5k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "bucket": "12.5k\u201315k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "bucket": "15k\u201317.5k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "bucket": "17.5k\u201320k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2024",
+  "bucket": "20k+",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "bucket": "0k\u20132.5k",
+  "claims": 16
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "bucket": "2.5k\u20135k",
+  "claims": 24
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "bucket": "5k\u20137.5k",
+  "claims": 12
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "bucket": "7.5k\u201310k",
+  "claims": 2
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "bucket": "10k\u201312.5k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "bucket": "12.5k\u201315k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "bucket": "15k\u201317.5k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "bucket": "17.5k\u201320k",
+  "claims": 0
+ },
+ {
+  "region": "East",
+  "year": "2025",
+  "bucket": "20k+",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "bucket": "0k\u20132.5k",
+  "claims": 45
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "bucket": "2.5k\u20135k",
+  "claims": 53
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "bucket": "5k\u20137.5k",
+  "claims": 49
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "bucket": "7.5k\u201310k",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "bucket": "10k\u201312.5k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "bucket": "12.5k\u201315k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "bucket": "15k\u201317.5k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "bucket": "17.5k\u201320k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "All",
+  "bucket": "20k+",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "bucket": "0k\u20132.5k",
+  "claims": 6
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "bucket": "2.5k\u20135k",
+  "claims": 7
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "bucket": "5k\u20137.5k",
+  "claims": 10
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "bucket": "7.5k\u201310k",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "bucket": "10k\u201312.5k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "bucket": "12.5k\u201315k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "bucket": "15k\u201317.5k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "bucket": "17.5k\u201320k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2023",
+  "bucket": "20k+",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "bucket": "0k\u20132.5k",
+  "claims": 16
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "bucket": "2.5k\u20135k",
+  "claims": 17
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "bucket": "5k\u20137.5k",
+  "claims": 15
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "bucket": "7.5k\u201310k",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "bucket": "10k\u201312.5k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "bucket": "12.5k\u201315k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "bucket": "15k\u201317.5k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "bucket": "17.5k\u201320k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2024",
+  "bucket": "20k+",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "bucket": "0k\u20132.5k",
+  "claims": 23
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "bucket": "2.5k\u20135k",
+  "claims": 29
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "bucket": "5k\u20137.5k",
+  "claims": 24
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "bucket": "7.5k\u201310k",
+  "claims": 2
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "bucket": "10k\u201312.5k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "bucket": "12.5k\u201315k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "bucket": "15k\u201317.5k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "bucket": "17.5k\u201320k",
+  "claims": 0
+ },
+ {
+  "region": "North",
+  "year": "2025",
+  "bucket": "20k+",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "bucket": "0k\u20132.5k",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "bucket": "2.5k\u20135k",
+  "claims": 10
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "bucket": "5k\u20137.5k",
+  "claims": 21
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "bucket": "7.5k\u201310k",
+  "claims": 20
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "bucket": "10k\u201312.5k",
+  "claims": 16
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "bucket": "12.5k\u201315k",
+  "claims": 15
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "bucket": "15k\u201317.5k",
+  "claims": 18
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "bucket": "17.5k\u201320k",
+  "claims": 7
+ },
+ {
+  "region": "South",
+  "year": "All",
+  "bucket": "20k+",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "bucket": "0k\u20132.5k",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "bucket": "2.5k\u20135k",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "bucket": "5k\u20137.5k",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "bucket": "7.5k\u201310k",
+  "claims": 3
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "bucket": "10k\u201312.5k",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "bucket": "12.5k\u201315k",
+  "claims": 5
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "bucket": "15k\u201317.5k",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "bucket": "17.5k\u201320k",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2023",
+  "bucket": "20k+",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "bucket": "0k\u20132.5k",
+  "claims": 0
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "bucket": "2.5k\u20135k",
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "bucket": "5k\u20137.5k",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "bucket": "7.5k\u201310k",
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "bucket": "10k\u201312.5k",
+  "claims": 6
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "bucket": "12.5k\u201315k",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "bucket": "15k\u201317.5k",
+  "claims": 7
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "bucket": "17.5k\u201320k",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2024",
+  "bucket": "20k+",
+  "claims": 2
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "bucket": "0k\u20132.5k",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "bucket": "2.5k\u20135k",
+  "claims": 1
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "bucket": "5k\u20137.5k",
+  "claims": 12
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "bucket": "7.5k\u201310k",
+  "claims": 11
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "bucket": "10k\u201312.5k",
+  "claims": 9
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "bucket": "12.5k\u201315k",
+  "claims": 8
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "bucket": "15k\u201317.5k",
+  "claims": 9
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "bucket": "17.5k\u201320k",
+  "claims": 4
+ },
+ {
+  "region": "South",
+  "year": "2025",
+  "bucket": "20k+",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "bucket": "0k\u20132.5k",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "bucket": "2.5k\u20135k",
+  "claims": 15
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "bucket": "5k\u20137.5k",
+  "claims": 16
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "bucket": "7.5k\u201310k",
+  "claims": 29
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "bucket": "10k\u201312.5k",
+  "claims": 17
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "bucket": "12.5k\u201315k",
+  "claims": 27
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "bucket": "15k\u201317.5k",
+  "claims": 20
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "bucket": "17.5k\u201320k",
+  "claims": 15
+ },
+ {
+  "region": "West",
+  "year": "All",
+  "bucket": "20k+",
+  "claims": 8
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "bucket": "0k\u20132.5k",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "bucket": "2.5k\u20135k",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "bucket": "5k\u20137.5k",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "bucket": "7.5k\u201310k",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "bucket": "10k\u201312.5k",
+  "claims": 3
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "bucket": "12.5k\u201315k",
+  "claims": 6
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "bucket": "15k\u201317.5k",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "bucket": "17.5k\u201320k",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2023",
+  "bucket": "20k+",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "bucket": "0k\u20132.5k",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "bucket": "2.5k\u20135k",
+  "claims": 8
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "bucket": "5k\u20137.5k",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "bucket": "7.5k\u201310k",
+  "claims": 9
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "bucket": "10k\u201312.5k",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "bucket": "12.5k\u201315k",
+  "claims": 11
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "bucket": "15k\u201317.5k",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "bucket": "17.5k\u201320k",
+  "claims": 2
+ },
+ {
+  "region": "West",
+  "year": "2024",
+  "bucket": "20k+",
+  "claims": 5
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "bucket": "0k\u20132.5k",
+  "claims": 1
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "bucket": "2.5k\u20135k",
+  "claims": 4
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "bucket": "5k\u20137.5k",
+  "claims": 9
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "bucket": "7.5k\u201310k",
+  "claims": 14
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "bucket": "10k\u201312.5k",
+  "claims": 9
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "bucket": "12.5k\u201315k",
+  "claims": 10
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "bucket": "15k\u201317.5k",
+  "claims": 13
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "bucket": "17.5k\u201320k",
+  "claims": 8
+ },
+ {
+  "region": "West",
+  "year": "2025",
+  "bucket": "20k+",
+  "claims": 2
+ }
+]

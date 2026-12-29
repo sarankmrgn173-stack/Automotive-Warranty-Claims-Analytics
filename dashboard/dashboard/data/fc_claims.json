@@ -1,0 +1,338 @@
+[
+ {
+  "month": "2023-01",
+  "value": 9.0,
+  "trend": 9.0,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-02",
+  "value": 6.0,
+  "trend": 6.0,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-03",
+  "value": 8.0,
+  "trend": 3.0,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-04",
+  "value": 10.0,
+  "trend": 3.125,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-05",
+  "value": 5.0,
+  "trend": 5.046875,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-06",
+  "value": 9.0,
+  "trend": 3.501953125,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-07",
+  "value": 9.0,
+  "trend": 5.416748046875,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-08",
+  "value": 12.0,
+  "trend": 6.822052001953125,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-09",
+  "value": 15.0,
+  "trend": 9.671947479248047,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-10",
+  "value": 19.0,
+  "trend": 13.262901782989502,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-11",
+  "value": 12.0,
+  "trend": 17.77551621198654,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2023-12",
+  "value": 17.0,
+  "trend": 15.809883899986744,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-01",
+  "value": 16.0,
+  "trend": 17.475832256488502,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-02",
+  "value": 16.0,
+  "trend": 17.62432740267832,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-03",
+  "value": 18.0,
+  "trend": 17.495534050438437,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-04",
+  "value": 19.0,
+  "trend": 18.49419561801369,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-05",
+  "value": 21.0,
+  "trend": 19.556751949549607,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-06",
+  "value": 17.0,
+  "trend": 21.268436121623864,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-07",
+  "value": 24.0,
+  "trend": 19.59072369245801,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-08",
+  "value": 27.0,
+  "trend": 22.803027016317834,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-09",
+  "value": 25.0,
+  "trend": 26.433800301208016,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-10",
+  "value": 28.0,
+  "trend": 27.069961906002103,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-11",
+  "value": 17.0,
+  "trend": 29.004297470148888,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2024-12",
+  "value": 19.0,
+  "trend": 22.970928068453663,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-01",
+  "value": 32.0,
+  "trend": 20.457877359049345,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-02",
+  "value": 36.0,
+  "trend": 27.14411733446602,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-03",
+  "value": 31.0,
+  "trend": 33.5942226553661,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-04",
+  "value": 28.0,
+  "trend": 33.99499748389539,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-05",
+  "value": 31.0,
+  "trend": 31.9460102126731,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-06",
+  "value": 26.0,
+  "trend": 32.30326530047782,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-07",
+  "value": 26.0,
+  "trend": 29.193984681820453,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-08",
+  "value": 26.0,
+  "trend": 27.240096287264212,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-09",
+  "value": 30.0,
+  "trend": 26.108140054078063,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-10",
+  "value": 20.0,
+  "trend": 28.028644430725233,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-11",
+  "value": 31.0,
+  "trend": 22.985316065208167,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2025-12",
+  "value": 24.0,
+  "trend": 26.96548737429861,
+  "kind": "Actual",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2026-01",
+  "value": 25.084887107056506,
+  "trend": 25.084887107056506,
+  "kind": "Simulated forecast",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2026-02",
+  "value": 24.687030526963706,
+  "trend": 24.687030526963706,
+  "kind": "Simulated forecast",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2026-03",
+  "value": 24.289173946870907,
+  "trend": 24.289173946870907,
+  "kind": "Simulated forecast",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2026-04",
+  "value": 23.891317366778107,
+  "trend": 23.891317366778107,
+  "kind": "Simulated forecast",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2026-05",
+  "value": 23.493460786685308,
+  "trend": 23.493460786685308,
+  "kind": "Simulated forecast",
+  "alpha": 0.5,
+  "beta": 0.25
+ },
+ {
+  "month": "2026-06",
+  "value": 23.09560420659251,
+  "trend": 23.09560420659251,
+  "kind": "Simulated forecast",
+  "alpha": 0.5,
+  "beta": 0.25
+ }
+]
